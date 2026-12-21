@@ -23,18 +23,19 @@ Arbeitsanweisungen und Kontext für Claude Code. Sprache der Seite und der Kommu
   - `kontakt` / `contact`: Platzhalter
   - `impressum` / `imprint`: Entwurf
   - `datenschutz` / `privacy`: Entwurf
-- `data/servicenow.yaml`: Videos (12) und Blogartikel (4). Neue Einträge hier ergänzen, nicht in den Templates.
+- `data/servicenow.yaml`: Videos (12, Felder `id`, `title`, `length`, `teaser_en`, `teaser_de`) und Blogartikel (4). Neue Einträge hier ergänzen, nicht in den Templates. Anrisstexte aus den YouTube-Beschreibungen gekürzt (Stand 21.12.2026), deutsche Fassung übersetzt; Prüfung durch Daniel offen.
+- `assets/videos/<id>.jpg`: Vorschaubilder (eigene Videos von Daniel), lokal abgelegt, damit beim Seitenbesuch nichts von YouTube/Google geladen wird. Hugo erzeugt WebP 480/960 px.
 - `data/projects.yaml`: nur öffentliche GitHub-Repos: Squire und ioBroker.sainlogic. Alle anderen Repos sind privat und gehören nicht auf die Seite.
 - `i18n/de.yaml`, `i18n/en.yaml`: feste Texte.
-- `layouts/`: eigene Templates, kein externes Theme. Ein Theme ist noch nicht entschieden.
-- `static/css/style.css`: Styles mit hellem und dunklem Modus.
+- `layouts/`: eigene Templates, kein externes Theme. Modernes eigenes Layout seit 21.12.2026.
+- `assets/css/style.css`: Styles mit hellem und dunklem Modus, per Hugo Pipes minifiziert und mit Hash versehen. ServiceNow-Seite in Farben angelehnt an die ServiceNow-Marke (#032d42, #62d84e; Werte nicht offiziell geprüft), ohne ServiceNow-Logo.
 - `README.md`: Bauanleitung und Liste offener Punkte.
 
 ## Bauen
 ```
-hugo --minify --gc --destination public
+hugo --minify --gc --destination public --cleanDestinationDir
 ```
-Hugo ist nicht global installiert. Die Version 0.170.1 war ein Test in der Workspace. Die Ausgabe in `public/` ist das, was ausgeliefert wird.
+Hugo ist nicht global installiert. Hugo extended 0.170.1 wird bei Bedarf in den Scratchpad geladen (GitHub-Release `hugo_extended_0.170.1_linux-amd64.tar.gz`). Die Ausgabe in `public/` ist das, was ausgeliefert wird.
 
 ## Inhalte, die als Daniels Angaben gelten (nicht unabhängig geprüft)
 - CMA: Daniel gehört zur ersten Gruppe des CMA-Programms und hat bei der Gestaltung der Inhalte mitgewirkt. Auf der Seite nur auf „Über mich“, nicht auf der Startseite. Eine ältere Quelle nennt 45 CMAs weltweit. Diese Zahl ist alt und darf nicht als aktueller Stand stehen.
@@ -53,7 +54,7 @@ Hugo ist nicht global installiert. Die Version 0.170.1 war ein Test in der Works
 3. Kontakt: Kontaktweg festlegen (E-Mail-Adresse). Kein Formular, keine Analytics.
 4. Blogartikel: vollständige Liste prüfen.
 5. Labs: bisher nur Knowledge-25-Lab-Video. Weitere Labs festlegen.
-6. Theme und Design: eigenes Layout oder Theme nach Vorbild wildgrube.com.
+6. Theme und Design: eigenes Layout umgesetzt (21.12.2026), Feedback von Daniel offen.
 7. Hugo-Version vor Umsetzung auf gohugo.io prüfen.
 
 ## Deployment (Homelab, live seit 21.12.2026)

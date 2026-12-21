@@ -1,0 +1,57 @@
+{{ define "main" }}
+{{ $sn := hugo.Data.servicenow }}
+{{ $en := eq .Site.Language.Lang "en" }}
+<section class="sn-hero">
+  <div class="container">
+    <p class="eyebrow">{{ T "sn_eyebrow" }}</p>
+    <h1>{{ .Title }}</h1>
+    <div class="lead">{{ .Content }}</div>
+    <ul class="stats">
+      <li><strong>{{ len $sn.videos }}</strong> {{ T "videos" }}</li>
+      <li><strong>{{ len $sn.blogs }}</strong> {{ T "blogs_short" }}</li>
+      <li><strong>2011</strong> {{ T "sn_since" }}</li>
+    </ul>
+  </div>
+</section>
+
+<section class="container sn-section">
+  <h2 class="section-title">{{ T "videos" }}</h2>
+  <ul class="video-grid">
+    {{ range $sn.videos }}
+    {{ $teaser := cond $en .teaser_en .teaser_de }}
+    <li>
+      <a class="video" href="https://www.youtube.com/watch?v={{ .id }}" rel="noopener">
+        <span class="thumb">
+          {{ with resources.Get (printf "videos/%s.jpg" .id) }}
+          {{ $s := .Resize "480x webp q80" }}{{ $l := .Resize "960x webp q75" }}
+          <img src="{{ $s.RelPermalink }}" srcset="{{ $s.RelPermalink }} 480w, {{ $l.RelPermalink }} 960w" sizes="(max-width: 40rem) 100vw, (max-width: 64rem) 50vw, 24rem" width="{{ $s.Width }}" height="{{ $s.Height }}" alt="" loading="lazy" decoding="async">
+          {{ end }}
+          <span class="play" aria-hidden="true"></span>
+          <span class="duration">{{ .length }}</span>
+        </span>
+        <span class="video-body">
+          <span class="video-title">{{ .title }}</span>
+          {{ with $teaser }}<span class="video-teaser">{{ . }}</span>{{ end }}
+          <span class="cta">{{ T "watch_youtube" }} →</span>
+        </span>
+      </a>
+    </li>
+    {{ end }}
+  </ul>
+</section>
+
+<section class="container sn-section">
+  <h2 class="section-title">{{ T "blogs" }}</h2>
+  <ul class="post-list">
+    {{ range $sn.blogs }}
+    <li>
+      <a class="post" href="{{ .url }}" rel="noopener">
+        <time datetime="{{ .date }}">{{ time.Format ":date_medium" .date }}</time>
+        <span class="post-title">{{ .title }}</span>
+        <span class="post-meta">{{ .platform }}</span>
+      </a>
+    </li>
+    {{ end }}
+  </ul>
+</section>
+{{ end }}

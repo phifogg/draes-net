@@ -1,0 +1,16 @@
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="{{ "/" | relLangURL }}"><span class="monogram" aria-hidden="true">DD</span>Daniel Draes</a>
+    <nav aria-label="{{ T "nav_main" }}">
+      {{ $current := .RelPermalink }}
+      {{ range site.Menus.main }}
+      <a href="{{ .URL | relLangURL }}"{{ if eq (.URL | relLangURL) $current }} aria-current="page"{{ end }}>{{ .Name }}</a>
+      {{ end }}
+    </nav>
+    <div class="lang">
+      {{ range .AllTranslations }}
+      <a href="{{ .RelPermalink }}" hreflang="{{ .Language.Lang }}" lang="{{ .Language.Lang }}"{{ if eq .Language.Lang $.Site.Language.Lang }} aria-current="true"{{ end }}>{{ upper .Language.Lang }}</a>
+      {{ end }}
+    </div>
+  </div>
+</header>

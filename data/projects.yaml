@@ -1,0 +1,13 @@
+# Nur öffentliche GitHub-Repos. Alle anderen Repos sind privat und gehören nicht auf die Seite.
+
+projects:
+  - name: "ioBroker.sainlogic"
+    url: "https://github.com/phifogg/ioBroker.sainlogic"
+    license: "MIT"
+    desc_de: "ioBroker-Adapter für Wetterstationen auf Sainlogic-Basis (laut Projektseite meist mit Firmware „EasyWeather“). Unterstützt den Listener- und den Scheduler-Modus."
+    desc_en: "ioBroker adapter for Sainlogic-based weather stations (usually with EasyWeather firmware). Supports listener and scheduler modes."
+  - name: "Squire"
+    url: "https://github.com/phifogg/squire-gear"
+    license: "MIT"
+    desc_de: "Schlanker Begleiter für ASUS-ROG-Peripherie unter macOS und Linux: Akkustand, Beleuchtung und DPI, ohne Armoury Crate. Der gemeinsame Kern ist in Rust geschrieben."
+    desc_en: "Lightweight companion for ASUS ROG peripherals on macOS and Linux: battery status, lighting and DPI, without Armoury Crate. The shared core is written in Rust."

@@ -1,0 +1,27 @@
+{{ define "main" }}
+<section class="hero">
+  <div class="container">
+    <h1>Daniel <span class="accent">Draes</span></h1>
+    <p class="lead">{{ T "home_lead" }}</p>
+    <div class="prose">{{ .Content }}</div>
+  </div>
+</section>
+<section class="container">
+  <div class="tiles">
+    {{ $sn := hugo.Data.servicenow }}
+    {{ range site.Menus.main }}
+      {{ with .Page }}
+        {{ $key := .Params.translationKey }}
+        {{ $desc := T (printf "tile_%s" $key) (dict "videos" (len $sn.videos) "blogs" (len $sn.blogs) "projects" (len hugo.Data.projects.projects)) }}
+        {{ if $desc }}
+        <a class="tile tile-{{ $key }}" href="{{ .RelPermalink }}">
+          <span class="tile-title">{{ .Title }}</span>
+          <span class="tile-desc">{{ $desc }}</span>
+          <span class="tile-arrow" aria-hidden="true">→</span>
+        </a>
+        {{ end }}
+      {{ end }}
+    {{ end }}
+  </div>
+</section>
+{{ end }}

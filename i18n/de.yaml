@@ -1,0 +1,38 @@
+- id: home_lead
+  translation: "Hier findest du mich, meine ServiceNow-Arbeit und meine Open-Source-Projekte."
+- id: videos
+  translation: "Videos"
+- id: blogs
+  translation: "Blogartikel in der ServiceNow Community"
+- id: projects
+  translation: "Projekte"
+- id: source_code
+  translation: "Quellcode auf GitHub"
+- id: license
+  translation: "Lizenz"
+- id: imprint
+  translation: "Impressum"
+- id: privacy
+  translation: "Datenschutz"
+- id: more
+  translation: "Mehr"
+- id: todo
+  translation: "Dieser Abschnitt ist noch in Arbeit."
+- id: nav_main
+  translation: "Hauptnavigation"
+- id: nav_footer
+  translation: "Rechtliches"
+- id: tile_about
+  translation: "Wer ich bin, Team Sol Germany und Ehrenamt."
+- id: tile_servicenow
+  translation: "{{ .videos }} Videos und {{ .blogs }} Blogartikel aus der Community."
+- id: tile_open-source
+  translation: "{{ .projects }} öffentliche Projekte auf GitHub."
+- id: sn_eyebrow
+  translation: "Labs · Videos · Blog"
+- id: blogs_short
+  translation: "Blogartikel"
+- id: sn_since
+  translation: "Start mit ServiceNow"
+- id: watch_youtube
+  translation: "Auf YouTube ansehen"

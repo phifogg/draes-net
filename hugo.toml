@@ -1,0 +1,82 @@
+baseURL = 'https://draes.net/'
+locale = 'de-CH'
+title = 'Daniel Draes'
+defaultContentLanguage = 'de'
+defaultContentLanguageInSubdir = true
+disableKinds = ['taxonomy', 'term', 'RSS', 'sitemap']
+enableRobotsTXT = true
+
+[params]
+  description = 'Daniel Draes: ServiceNow, Open Source und Homelab'
+
+[languages]
+
+  [languages.de]
+    label = 'Deutsch'
+    weight = 1
+    title = 'Daniel Draes'
+
+    [[languages.de.menus.main]]
+      name = 'Über mich'
+      pageRef = '/ueber-mich'
+      weight = 1
+
+    [[languages.de.menus.main]]
+      name = 'ServiceNow'
+      pageRef = '/servicenow'
+      weight = 2
+
+    [[languages.de.menus.main]]
+      name = 'Open Source'
+      pageRef = '/open-source'
+      weight = 3
+
+    [[languages.de.menus.main]]
+      name = 'Kontakt'
+      pageRef = '/kontakt'
+      weight = 4
+
+    [[languages.de.menus.footer]]
+      name = 'Impressum'
+      pageRef = '/impressum'
+      weight = 1
+
+    [[languages.de.menus.footer]]
+      name = 'Datenschutz'
+      pageRef = '/datenschutz'
+      weight = 2
+
+  [languages.en]
+    label = 'English'
+    weight = 2
+    title = 'Daniel Draes'
+
+    [[languages.en.menus.main]]
+      name = 'About'
+      pageRef = '/about'
+      weight = 1
+
+    [[languages.en.menus.main]]
+      name = 'ServiceNow'
+      pageRef = '/servicenow'
+      weight = 2
+
+    [[languages.en.menus.main]]
+      name = 'Open Source'
+      pageRef = '/open-source'
+      weight = 3
+
+    [[languages.en.menus.main]]
+      name = 'Contact'
+      pageRef = '/contact'
+      weight = 4
+
+    [[languages.en.menus.footer]]
+      name = 'Imprint'
+      pageRef = '/imprint'
+      weight = 1
+
+    [[languages.en.menus.footer]]
+      name = 'Privacy'
+      pageRef = '/privacy'
+      weight = 2
