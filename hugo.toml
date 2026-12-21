@@ -9,6 +9,8 @@ enableRobotsTXT = true
 [params]
   # Theme-Variante: Datei assets/css/themes/<name>.css, wird an style.css angehängt
   themeVariant = 'editorial'
+  # Farbschema: 'light' = immer hell, 'light dark' = folgt dem System
+  colorScheme = 'light'
   description = 'Daniel Dräs: ServiceNow, Open Source und Homelab'
 
 [languages]

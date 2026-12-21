@@ -6,10 +6,10 @@
   --accent: #b4441c; --accent-2: #b4441c;
   --shadow: none; --shadow-hover: none; --radius: 3px;
   --header-bg: rgb(247 243 236 / .92);
+  --sn-link: #0a5a7a;
+  color-scheme: light;
 }
-@media (prefers-color-scheme: dark) {
-  :root { --bg: #171513; --surface: #1f1c19; --fg: #efe8de; --muted: #a89f94; --border: #3a342d; --accent: #f08a5d; --accent-2: #f08a5d; --header-bg: rgb(23 21 19 / .92); }
-}
+/* Editorial ist bewusst immer hell (Wunsch Daniel, 21.12.2026): die Dunkel-Werte aus style.css werden hier überschrieben. */
 
 h1, h2, h3, .brand, .tile-title, .project-text h2, .video-title { font-family: "Fraunces", Georgia, serif; letter-spacing: -0.01em; }
 h1 { font-weight: 600; }
@@ -43,7 +43,7 @@ h1 { font-weight: 600; }
 
 .shot, .project-row.flip .shot { transform: none; border-radius: 3px; box-shadow: 0 0 0 1px var(--border); }
 .btn { border-radius: 0; }
-.page-projects { --oss-bg: #f7f3ec; --oss-soft: #f1e4d4; --oss-accent: #b4441c; }
+.page-projects { --oss-bg: #f7f3ec; --oss-ink: #2b2118; --oss-soft: #f1e4d4; --oss-accent: #b4441c; }
 @media (max-width: 40rem) {
   .site-header nav a { margin-inline: .25rem; padding-inline: .1rem; }
 }
