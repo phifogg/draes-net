@@ -56,10 +56,10 @@ Hugo ist nicht global installiert. Die Version 0.170.1 war ein Test in der Works
 6. Theme und Design: eigenes Layout oder Theme nach Vorbild wildgrube.com.
 7. Hugo-Version vor Umsetzung auf gohugo.io prüfen.
 
-## Deployment (Homelab, noch nicht umgesetzt)
+## Deployment (Homelab, live seit 21.12.2026)
 - Ziel: Server volantis (Homelab, 192.168.5.3). Auslieferung über nginx-Container `draes-net-web` im Portainer-Stack `draes-net`, Netz `proxy-network`, kein veröffentlichter Port.
-- Öffentlich über Nginx Proxy Manager (Container `nginx-proxy-manager`, Port 81 für die Oberfläche). Proxy-Host `draes.net` ist angelegt (Ziel `http://draes-net-web:80`, aktuell HTTP only). Let's Encrypt und Force SSL stehen noch aus.
-- Das Repo `phifogg/draes-net` ist öffentlich. Dort liegt die Build-Ausgabe in `public/` plus README. Der Erstcommit ist vorbereitet, der Push muss von Daniel erfolgen.
+- Öffentlich über Nginx Proxy Manager (Container `nginx-proxy-manager`, Port 81 für die Oberfläche). Proxy-Host `draes.net` ist angelegt (Ziel `http://draes-net-web:80`) mit Let's Encrypt und Force SSL (Force SSL laut Daniel gesetzt, HTTPS von aussen geprüft 21.12.2026). Eintrag in der Homelab-Doku: `docs/homelab.md`, Abschnitt 2, 4 und Punkt 15.
+- Das Repo `phifogg/draes-net` ist öffentlich. Dort liegt die Build-Ausgabe in `public/` plus README. Gepusht, auf volantis läuft alle 10 Minuten `git pull` per Cron.
 - Auf volantis: `git clone https://github.com/phifogg/draes-net.git /opt/docker/draes-net/repo`. Im Compose-Volume wird nur `/opt/docker/draes-net/repo/public` eingebunden. Damit ist `.git` nicht im Web erreichbar.
 - Update: `cd /opt/docker/draes-net/repo && git pull`.
 - Ablage in `/opt/docker/draes-net/` liegt außerhalb des Backrest-Backups; soll später ins Backup (Backrest-Konfiguration auf volantis anpassen).

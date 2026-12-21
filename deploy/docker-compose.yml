@@ -5,7 +5,7 @@
 
 services:
   web:
-    image: nginx:1.28-alpine
+    image: nginx:1.27-alpine
     container_name: draes-net-web
     restart: unless-stopped
     volumes:
