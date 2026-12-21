@@ -1,6 +1,7 @@
 # Ehrenamt: Angaben zu Daniels Rolle und Zeitraum sind Daniels Angaben (21.12.2026).
 # Beschreibungen der Organisationen nach deren Startseiten (abgerufen 21.12.2026).
 # Screenshots unter assets/volunteering/ (Startseiten, Stand 21.12.2026).
+# mustang.jpg: Foto von Daniel, EXIF/GPS entfernt, Kennzeichen verpixelt. photo: true = ohne Browser-Rahmen.
 items:
   - name: "Skiclub Gams"
     url: "https://www.scgams.ch/"
@@ -13,7 +14,10 @@ items:
     desc_en: "Since 2018 I have been the lead for the JO at Skiclub Gams, the club's youth organisation. That is what youth work in a Swiss ski club is called."
   - name: "Sternenfahrt – V8 hilft Kindern"
     url: "https://www.sternenfahrt.ch/"
-    image: "sternenfahrt.png"
+    image: "mustang.jpg"
+    photo: true
+    alt_de: "Mein Mustang vor den Bergen"
+    alt_en: "My Mustang in front of the mountains"
     role_de: "Fahrer mit dem Mustang"
     role_en: "Driver with my Mustang"
     desc_de: "Die Sternenfahrt organisiert seit 2016 ganztägige Ausfahrten mit US-Cars für Kinder in schwierigen Lebensumständen und ihre Familien. Ich fahre mit meinem Mustang mit."

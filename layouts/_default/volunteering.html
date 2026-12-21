@@ -10,10 +10,10 @@
   {{ range $i, $p := hugo.Data.volunteering.items }}
   <article class="project-row{{ if modBool $i 2 }}{{ else }} flip{{ end }}">
     <a class="shot" href="{{ .url }}" rel="noopener" tabindex="-1" aria-hidden="true">
-      <span class="shot-bar"><i></i><i></i><i></i></span>
+      {{ if not .photo }}<span class="shot-bar"><i></i><i></i><i></i></span>{{ end }}
       {{ with .image }}{{ with resources.Get (printf "volunteering/%s" .) }}
       {{ $s := .Resize "760x webp q82" }}{{ $l := .Resize "1400x webp q78" }}
-      <img src="{{ $s.RelPermalink }}" srcset="{{ $s.RelPermalink }} 760w, {{ $l.RelPermalink }} 1400w" sizes="(max-width: 56rem) 100vw, 40rem" width="{{ $s.Width }}" height="{{ $s.Height }}" alt="{{ T "screenshot" }}: {{ $p.name }}" loading="lazy" decoding="async">
+      <img src="{{ $s.RelPermalink }}" srcset="{{ $s.RelPermalink }} 760w, {{ $l.RelPermalink }} 1400w" sizes="(max-width: 56rem) 100vw, 40rem" width="{{ $s.Width }}" height="{{ $s.Height }}" alt="{{ if $p.photo }}{{ cond $en $p.alt_en $p.alt_de }}{{ else }}{{ T "screenshot" }}: {{ $p.name }}{{ end }}" loading="lazy" decoding="async">
       {{ end }}{{ end }}
     </a>
     <div class="project-text">

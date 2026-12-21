@@ -5,3 +5,6 @@ Profile.pdf
 *.pdf
 # Original-Fotos (mit EXIF/GPS), nicht ins öffentliche Repo
 PXL_*.jpg
+
+# Originaldateien von Daniel (Fotos mit GPS, LinkedIn-PDF): nie ins Repo
+originale/
