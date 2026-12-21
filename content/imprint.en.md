@@ -3,11 +3,12 @@ title: "Imprint"
 translationKey: "imprint"
 ---
 
-**Draft, must be checked before publication.**
+Responsible for this website:
 
-Details as required by the applicable rules:
+Daniel Dräs\
+Eastern Switzerland\
+Email: {{< email >}}
 
-- Name: TODO
-- Address: TODO
-- Contact: {{< email >}}
-- Responsible for content: TODO
+This is a private website. It does not offer goods or services and contains no advertising.
+
+The operators of linked websites are responsible for their content.

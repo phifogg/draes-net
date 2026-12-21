@@ -8,6 +8,10 @@ services:
     image: nginx:1.27-alpine
     container_name: draes-net-web
     restart: unless-stopped
+    # Keine Container-Logs: Docker würde sie ohne Grenze aufbewahren (json-file ohne Rotation).
+    # Zugriffe protokolliert bereits Nginx Proxy Manager (Rotation: wöchentlich, 4 bzw. 10 Stände).
+    logging:
+      driver: none
     volumes:
       - /opt/docker/draes-net/repo/public:/usr/share/nginx/html:ro
     networks:

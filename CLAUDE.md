@@ -57,8 +57,8 @@ Hugo ist nicht global installiert. Hugo extended 0.170.1 wird bei Bedarf in den 
 - Open Source: Squire (https://github.com/phifogg/squire-gear, MIT, Version 0.8.0) und ioBroker.sainlogic (https://github.com/phifogg/ioBroker.sainlogic, MIT, zuletzt 1.2.11).
 
 ## Offene Punkte vor Veröffentlichung
-1. Impressum: Name, Anschrift, Kontakt, Verantwortliche. Muss rechtlich geprüft werden (Daniel ist in der Schweiz, die Domain ist .net; nicht als Juristen angenommen).
-2. Datenschutz: Hosting-Angaben, Text prüfen.
+1. Impressum: schlanke Variante (Name, Ostschweiz/Schweiz, geschützte E-Mail; keine Wohnadresse), von Daniel gewählt am 21.12.2026. Grundlage: Recherche, wonach UWG Art. 3 Abs. 1 lit. s nur für Anbieter von Waren/Werken/Leistungen gilt; Geltung des deutschen § 18 MStV für Schweizer Anbieter ungeklärt. Keine Rechtsberatung, juristische Prüfung empfohlen.
+2. Datenschutz: Entwurf nach revDSG (21.12.2026). Logs geprüft (21.12.2026): NPM rotiert Access-Logs wöchentlich, 4 Stände (ca. 5 Wochen), Error-Logs wöchentlich, 10 Stände (`notifempty`, daher bei wenig Fehlern auch älter). Container `draes-net-web` hatte json-file ohne Rotation, deshalb `logging: driver: none` in der Compose-Datei (im Portainer-Stack übernommen, laut Daniel 21.12.2026). Mailserver ist Teil des Homelabs (Daniels Angabe). Backrest sichert das NPM-Volume `npm_data` (im Backrest-Container `/data/npm_data`, geprüft 21.12.2026), damit auch die Logs. Ausschluss `/data/npm_data/logs` im Backrest-Plan eingetragen (laut Daniel 21.12.2026); ältere Snapshots enthalten die Logs, bis Backrest sie entfernt. Gebaute Seite geprüft: keine externen Ressourcen, keine Cookies.
 3. Kontakt: E-Mail und LinkedIn erledigt (21.12.2026).
 4. Blogartikel: vollständige Liste prüfen.
 5. Labs: bisher nur Knowledge-25-Lab-Video. Weitere Labs festlegen.

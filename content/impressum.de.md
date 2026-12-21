@@ -3,11 +3,12 @@ title: "Impressum"
 translationKey: "imprint"
 ---
 
-**Entwurf, muss vor Veröffentlichung geprüft werden.**
+Verantwortlich für diese Website:
 
-Angaben gemäss den anwendbaren Vorgaben:
+Daniel Dräs\
+Ostschweiz, Schweiz\
+E-Mail: {{< email >}}
 
-- Name: TODO
-- Anschrift: TODO
-- Kontakt: {{< email >}}
-- Verantwortlich für den Inhalt: TODO
+Dies ist eine private Website. Sie bietet keine Waren oder Dienstleistungen an und enthält keine Werbung.
+
+Für die Inhalte verlinkter Websites sind deren Betreiber verantwortlich.
