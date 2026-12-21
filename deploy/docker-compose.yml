@@ -1,0 +1,18 @@
+# Portainer-Stack "draes-net" auf volantis
+# Liefert nur /opt/docker/draes-net/repo/public aus (read-only), .git bleibt aussen vor.
+# Kein veröffentlichter Port: Zugriff nur über Nginx Proxy Manager im proxy-network.
+# Image-Tag bewusst gepinnt (volantis: CPU ohne x86-64-v2, kein :latest).
+
+services:
+  web:
+    image: nginx:1.28-alpine
+    container_name: draes-net-web
+    restart: unless-stopped
+    volumes:
+      - /opt/docker/draes-net/repo/public:/usr/share/nginx/html:ro
+    networks:
+      - proxy-network
+
+networks:
+  proxy-network:
+    external: true

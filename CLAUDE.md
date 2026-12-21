@@ -64,7 +64,7 @@ Hugo ist nicht global installiert. Die Version 0.170.1 war ein Test in der Works
 - Update: `cd /opt/docker/draes-net/repo && git pull`.
 - Ablage in `/opt/docker/draes-net/` liegt außerhalb des Backrest-Backups; soll später ins Backup (Backrest-Konfiguration auf volantis anpassen).
 - Volantis hat eine alte CPU ohne x86-64-v2. Keine `:latest`-Images verwenden.
-- Compose und Ablauf: `claude/draes-net-stack.md` im Homelab-Projekt.
+- Compose: `deploy/docker-compose.yml` in diesem Repo. Ablauf (Einrichtung, Sync per Cron alle 10 Minuten): `README.md`. Die früher genannte Datei `claude/draes-net-stack.md` gibt es im Homelab-Repo nicht (geprüft 21.12.2026).
 
 ## Sicherheits- und Stilregeln
 - Keine privaten Angaben (Adresse, Telefon, Mailadresse) veröffentlichen, die Daniel nicht bestätigt hat.
