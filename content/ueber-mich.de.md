@@ -1,7 +1,7 @@
 ---
 title: "Über mich"
 translationKey: "about"
-description: "Über Daniel Draes: ServiceNow, Community und Ehrenamt"
+description: "Über Daniel Dräs: ServiceNow, Community und Ehrenamt"
 ---
 
 Ich arbeite seit 2011 mit ServiceNow. Ich bin Certified Master Architect (CMA). Ich gehörte zur ersten Gruppe des CMA-Programms und habe bei der Gestaltung der Inhalte mitgewirkt.

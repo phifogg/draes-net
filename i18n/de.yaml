@@ -36,3 +36,9 @@
   translation: "Start mit ServiceNow"
 - id: watch_youtube
   translation: "Auf YouTube ansehen"
+- id: screenshot
+  translation: "Screenshot"
+- id: certifications
+  translation: "Zertifizierung & Community"
+- id: sn_profile
+  translation: "Mein Profil in der ServiceNow Community"

@@ -17,6 +17,8 @@ Ergebnis liegt in `public/`. Diesen Ordner liefert der Server aus (siehe Deploym
 - `data/projects.yaml`: nur öffentliche GitHub-Repos (Squire, iobroker.sainlogic).
 - `i18n/*.yaml`: feste Texte je Sprache.
 - `layouts/`: Templates, eigenes Layout ohne externes Theme.
+- `assets/css/themes/editorial.css`: aktives Theme (Papier, Fraunces-Überschriften). Schrift unter `static/fonts/`.
+- `assets/projects/`: Screenshots der Open-Source-Projekte (aus den öffentlichen Repos).
 - `assets/css/style.css`: Styles mit hellem und dunklem Modus. Die ServiceNow-Seite nutzt Farben angelehnt an die ServiceNow-Markenfarben, ohne Logo.
 
 ## Offen vor Veröffentlichung
@@ -25,7 +27,8 @@ Ergebnis liegt in `public/`. Diesen Ordner liefert der Server aus (siehe Deploym
 - Kontakt: Kontaktweg ist nicht festgelegt. Kein Formular, keine Analytics (`kontakt.de.md`, `contact.en.md`).
 - Blogartikel: Liste aus dem Profil ist unvollständig. Vollständige Liste prüfen.
 - Labs: nur das Knowledge-25-Lab-Video ist benannt. Weitere Labs festlegen.
-- Theme und Design: eigenes modernes Layout seit 21.12.2026 (Entwurf, Feedback von Daniel offen).
+- Theme und Design: Variante „editorial“ (21.12.2026), gesetzt über `themeVariant` in `hugo.toml`.
+- Zertifizierungen und Profil-Link: `data/servicenow.yaml` unter `certifications`.
 - Anrisstexte der Videos: aus den YouTube-Beschreibungen gekürzt, deutsche Fassung übersetzt. Von Daniel prüfen.
 - Team-Sol-Gründungsjahr (2001) und Angabe „mitgegründet“: als Angabe von Daniel übernommen, nicht unabhängig geprüft.
 

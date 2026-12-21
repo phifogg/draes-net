@@ -2,7 +2,8 @@
 {{ $sn := hugo.Data.servicenow }}
 {{ $en := eq .Site.Language.Lang "en" }}
 <section class="sn-hero">
-  <div class="container">
+  <div class="container sn-hero-grid">
+  <div>
     <p class="eyebrow">{{ T "sn_eyebrow" }}</p>
     <h1>{{ .Title }}</h1>
     <div class="lead">{{ .Content }}</div>
@@ -11,6 +12,21 @@
       <li><strong>{{ len $sn.blogs }}</strong> {{ T "blogs_short" }}</li>
       <li><strong>2011</strong> {{ T "sn_since" }}</li>
     </ul>
+  </div>
+  {{ with $sn.certifications }}
+  <aside class="certs" aria-label="{{ T "certifications" }}">
+    <p class="certs-label">{{ T "certifications" }}</p>
+    <ul>
+      {{ range .items }}
+      <li class="cert">
+        <span class="cert-short">{{ .short }}</span>
+        <span class="cert-name">{{ .name }}{{ with cond $en .detail_en .detail_de }}<small>{{ . }}</small>{{ end }}</span>
+      </li>
+      {{ end }}
+    </ul>
+    {{ with .profile_url }}<a class="certs-link" href="{{ . }}" rel="noopener">{{ T "sn_profile" }} →</a>{{ end }}
+  </aside>
+  {{ end }}
   </div>
 </section>
 

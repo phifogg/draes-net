@@ -1,20 +1,31 @@
 {{ define "main" }}
-<article class="container page">
-  <header class="page-head">
+{{ $en := eq .Site.Language.Lang "en" }}
+<section class="oss-hero">
+  <div class="container">
+    <p class="eyebrow">GitHub</p>
     <h1>{{ .Title }}</h1>
-    <div class="prose lead">{{ .Content }}</div>
-  </header>
-  <ul class="project-grid">
-    {{ range hugo.Data.projects.projects }}
-    <li>
-      <a class="card project" href="{{ .url }}" rel="noopener">
-        <span class="project-icon" aria-hidden="true">&lt;/&gt;</span>
-        <h2>{{ .name }}</h2>
-        <p>{{ if eq $.Site.Language.Lang "en" }}{{ .desc_en }}{{ else }}{{ .desc_de }}{{ end }}</p>
-        <span class="meta"><span class="badge">{{ T "license" }}: {{ .license }}</span> {{ T "source_code" }} →</span>
-      </a>
-    </li>
-    {{ end }}
-  </ul>
-</article>
+    <div class="lead">{{ .Content }}</div>
+  </div>
+</section>
+<section class="container oss-list">
+  {{ range $i, $p := hugo.Data.projects.projects }}
+  <article class="project-row{{ if modBool $i 2 }}{{ else }} flip{{ end }}">
+    <a class="shot" href="{{ .url }}" rel="noopener" tabindex="-1" aria-hidden="true">
+      <span class="shot-bar"><i></i><i></i><i></i></span>
+      {{ with .image }}{{ with resources.Get (printf "projects/%s" .) }}
+      {{ $s := .Resize "760x webp q82" }}{{ $l := .Resize "1400x webp q78" }}
+      <img src="{{ $s.RelPermalink }}" srcset="{{ $s.RelPermalink }} 760w, {{ $l.RelPermalink }} 1400w" sizes="(max-width: 56rem) 100vw, 40rem" width="{{ $s.Width }}" height="{{ $s.Height }}" alt="{{ T "screenshot" }}: {{ $p.name }}" loading="lazy" decoding="async">
+      {{ end }}{{ end }}
+    </a>
+    <div class="project-text">
+      <h2><a href="{{ .url }}" rel="noopener">{{ .name }}</a></h2>
+      <p>{{ cond $en .desc_en .desc_de }}</p>
+      <div class="project-meta">
+        <span class="badge">{{ T "license" }}: {{ .license }}</span>
+        <a class="btn" href="{{ .url }}" rel="noopener">{{ T "source_code" }} →</a>
+      </div>
+    </div>
+  </article>
+  {{ end }}
+</section>
 {{ end }}

@@ -1,20 +1,22 @@
 baseURL = 'https://draes.net/'
 locale = 'de-CH'
-title = 'Daniel Draes'
+title = 'Daniel Dräs'
 defaultContentLanguage = 'de'
 defaultContentLanguageInSubdir = true
 disableKinds = ['taxonomy', 'term', 'RSS', 'sitemap']
 enableRobotsTXT = true
 
 [params]
-  description = 'Daniel Draes: ServiceNow, Open Source und Homelab'
+  # Theme-Variante: Datei assets/css/themes/<name>.css, wird an style.css angehängt
+  themeVariant = 'editorial'
+  description = 'Daniel Dräs: ServiceNow, Open Source und Homelab'
 
 [languages]
 
   [languages.de]
     label = 'Deutsch'
     weight = 1
-    title = 'Daniel Draes'
+    title = 'Daniel Dräs'
 
     [[languages.de.menus.main]]
       name = 'Über mich'
@@ -49,7 +51,7 @@ enableRobotsTXT = true
   [languages.en]
     label = 'English'
     weight = 2
-    title = 'Daniel Draes'
+    title = 'Daniel Dräs'
 
     [[languages.en.menus.main]]
       name = 'About'

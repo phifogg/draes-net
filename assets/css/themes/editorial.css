@@ -1,0 +1,49 @@
+/* Theme „Editorial“: Papier, Tinte, Serifen-Überschriften (Fraunces, OFL) */
+@font-face { font-family: "Fraunces"; src: url("/fonts/fraunces.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+
+:root {
+  --bg: #f7f3ec; --surface: #fffdf9; --fg: #1d1a17; --muted: #6d655c; --border: #d9cfc1;
+  --accent: #b4441c; --accent-2: #b4441c;
+  --shadow: none; --shadow-hover: none; --radius: 3px;
+  --header-bg: rgb(247 243 236 / .92);
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #171513; --surface: #1f1c19; --fg: #efe8de; --muted: #a89f94; --border: #3a342d; --accent: #f08a5d; --accent-2: #f08a5d; --header-bg: rgb(23 21 19 / .92); }
+}
+
+h1, h2, h3, .brand, .tile-title, .project-text h2, .video-title { font-family: "Fraunces", Georgia, serif; letter-spacing: -0.01em; }
+h1 { font-weight: 600; }
+.video-title { font-weight: 600; font-size: 1.12rem; }
+
+.monogram { display: none; }
+.brand { font-size: 1.35rem; font-weight: 600; }
+.site-header nav a { border-radius: 0; padding-inline: .2rem; margin-inline: .45rem; }
+.site-header nav a:hover { background: none; color: var(--accent); }
+.site-header nav a[aria-current="page"] { background: none; box-shadow: inset 0 -2px 0 var(--accent); }
+.lang { border: 0; }
+.lang a[aria-current="true"] { box-shadow: none; background: none; text-decoration: underline; text-underline-offset: .3em; }
+
+.hero::before { display: none; }
+.hero h1 { font-weight: 500; font-size: clamp(3rem, 9vw, 6rem); }
+.hero .accent { background: none; color: var(--accent); font-style: italic; -webkit-text-fill-color: currentColor; }
+
+.tiles { gap: 0 2rem; }
+.tile { background: none; border: 0; border-top: 1px solid var(--fg); border-radius: 0; box-shadow: none; padding: 1.25rem 0 2.75rem; }
+.tile:hover { transform: none; box-shadow: none; }
+.tile:hover .tile-title { color: var(--accent); }
+.tile-title { font-size: 1.7rem; font-weight: 500; }
+.tile-arrow { left: 0; }
+.tile-servicenow, .tile-servicenow:hover { box-shadow: none; }
+
+.video, .post { box-shadow: none; }
+.video:hover { transform: none; box-shadow: none; border-color: var(--fg); }
+.post { border-left-width: 1px; border-left-color: var(--border); }
+.post:hover { transform: none; box-shadow: none; border-color: var(--fg); }
+.eyebrow { border-radius: 0; }
+
+.shot, .project-row.flip .shot { transform: none; border-radius: 3px; box-shadow: 0 0 0 1px var(--border); }
+.btn { border-radius: 0; }
+.page-projects { --oss-bg: #f7f3ec; --oss-soft: #f1e4d4; --oss-accent: #b4441c; }
+@media (max-width: 40rem) {
+  .site-header nav a { margin-inline: .25rem; padding-inline: .1rem; }
+}

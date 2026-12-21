@@ -8,7 +8,7 @@ Arbeitsanweisungen und Kontext für Claude Code. Sprache der Seite und der Kommu
 - Angaben, die Daniel gemacht hat, als seine Angaben kennzeichnen, wenn sie nicht unabhängig geprüft sind.
 
 ## Was die Seite ist
-- Digitale Visitenkarte von Daniel Draes, zweisprachig (DE und EN).
+- Digitale Visitenkarte von Daniel Dräs (Schreibweise mit Umlaut; Domain bleibt draes.net), zweisprachig (DE und EN).
 - Vorbild für Aufbau und Stil: wildgrube.com.
 - Kein Blog-System, keine Kommentare, keine Analytics, kein Kontaktformular.
 - Statisch, gebaut mit Hugo. Pflege selten, daher wenig Aufwand bevorzugen.
@@ -27,7 +27,10 @@ Arbeitsanweisungen und Kontext für Claude Code. Sprache der Seite und der Kommu
 - `assets/videos/<id>.jpg`: Vorschaubilder (eigene Videos von Daniel), lokal abgelegt, damit beim Seitenbesuch nichts von YouTube/Google geladen wird. Hugo erzeugt WebP 480/960 px.
 - `data/projects.yaml`: nur öffentliche GitHub-Repos: Squire und ioBroker.sainlogic. Alle anderen Repos sind privat und gehören nicht auf die Seite.
 - `i18n/de.yaml`, `i18n/en.yaml`: feste Texte.
-- `layouts/`: eigene Templates, kein externes Theme. Modernes eigenes Layout seit 21.12.2026.
+- `layouts/`: eigene Templates, kein externes Theme.
+- Design: Theme-Variante „editorial“ (`assets/css/themes/editorial.css`, gewählt von Daniel am 21.12.2026; Varianten „Raster“ und „Freundlich“ verworfen, „Freundlich“ zu kitschig). Auswahl über `themeVariant` in `hugo.toml`. Schrift Fraunces (OFL) selbst gehostet unter `static/fonts/`, keine externen Schriften. Keine Kapitelnummern (Daniels Wunsch).
+- `data/servicenow.yaml` → `certifications`: CMA und „Knowledge Attendee 8×“ (Anzahl laut Daniel, statt Jahreszahlen) im Header der ServiceNow-Seite. `profile_url`: Community-Profil (Angabe von Daniel, URL liefert ohne Login 403). Ob es zusätzlich ein Profil in der ServiceNow University gibt, ist offen.
+- `data/projects.yaml` → `image`: Screenshot aus dem öffentlichen Repo, abgelegt unter `assets/projects/`.
 - `assets/css/style.css`: Styles mit hellem und dunklem Modus, per Hugo Pipes minifiziert und mit Hash versehen. ServiceNow-Seite in Farben angelehnt an die ServiceNow-Marke (#032d42, #62d84e; Werte nicht offiziell geprüft), ohne ServiceNow-Logo.
 - `README.md`: Bauanleitung und Liste offener Punkte.
 
@@ -54,7 +57,7 @@ Hugo ist nicht global installiert. Hugo extended 0.170.1 wird bei Bedarf in den 
 3. Kontakt: Kontaktweg festlegen (E-Mail-Adresse). Kein Formular, keine Analytics.
 4. Blogartikel: vollständige Liste prüfen.
 5. Labs: bisher nur Knowledge-25-Lab-Video. Weitere Labs festlegen.
-6. Theme und Design: eigenes Layout umgesetzt (21.12.2026), Feedback von Daniel offen.
+6. Theme und Design: Editorial gewählt (21.12.2026). Offen: weitere Zertifizierungen.
 7. Hugo-Version vor Umsetzung auf gohugo.io prüfen.
 
 ## Deployment (Homelab, live seit 21.12.2026)

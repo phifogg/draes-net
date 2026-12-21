@@ -8,6 +8,20 @@
 # - teaser_en: gekürzt aus der YouTube-Beschreibung (Stand 21.12.2026).
 # - teaser_de: Übersetzung von teaser_en. Bitte von Daniel prüfen.
 
+# Zertifizierungen (Angabe von Daniel, nicht unabhängig geprüft).
+# profile_url: Profil von Daniel in der ServiceNow Community (Angabe von Daniel, 21.12.2026; Seite liefert ohne Login 403, nicht geprüft).
+#   Leer lassen, wenn kein Link angezeigt werden soll.
+certifications:
+  profile_url: "https://www.servicenow.com/community/user/viewprofilepage/user-id/221178"
+  items:
+    - short: "CMA"
+      name: "Certified Master Architect"
+    # Knowledge-Teilnahmen: Anzahl laut Daniel (21.12.2026). Bei neuer Teilnahme hochzählen.
+    - short: "8×"
+      name: "Knowledge Attendee"
+      detail_de: "8 Teilnahmen an der ServiceNow Knowledge"
+      detail_en: "Attended ServiceNow Knowledge 8 times"
+
 videos:
   - id: "-M9hFYRTQgE"
     title: "Spoke Generator Hands-On: AI-Powered Integrations"

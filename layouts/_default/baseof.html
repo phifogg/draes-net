@@ -9,7 +9,9 @@
   {{ range .AllTranslations }}
   <link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ .Permalink }}">
   {{ end }}
-  {{ $css := resources.Get "css/style.css" | minify | fingerprint }}
+  {{ $parts := slice (resources.Get "css/style.css") }}
+  {{ with site.Params.themeVariant }}{{ with resources.Get (printf "css/themes/%s.css" .) }}{{ $parts = $parts | append . }}{{ end }}{{ end }}
+  {{ $css := $parts | resources.Concat "css/site.css" | minify | fingerprint }}
   <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
 </head>
 <body class="{{ if .IsHome }}page-home{{ else }}page-{{ .Layout | default "single" }}{{ end }}">
