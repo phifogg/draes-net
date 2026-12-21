@@ -1,6 +1,13 @@
 {{ define "main" }}
 <article class="container narrow page">
   <h1>{{ .Title }}</h1>
+  {{ with .Params.screenshot }}{{ with resources.Get . }}
+  {{ $s := .Resize "760x webp q82" }}{{ $l := .Resize "1400x webp q78" }}
+  <a class="shot page-shot" href="{{ $.Params.screenshot_url }}" rel="noopener" tabindex="-1" aria-hidden="true">
+    <span class="shot-bar"><i></i><i></i><i></i></span>
+    <img src="{{ $s.RelPermalink }}" srcset="{{ $s.RelPermalink }} 760w, {{ $l.RelPermalink }} 1400w" sizes="(max-width: 48rem) 100vw, 46rem" width="{{ $s.Width }}" height="{{ $s.Height }}" alt="{{ T "screenshot" }}: {{ $.Title }}" decoding="async">
+  </a>
+  {{ end }}{{ end }}
   <div class="prose">{{ .Content }}</div>
 </article>
 {{ end }}

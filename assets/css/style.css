@@ -465,3 +465,6 @@ ul { padding: 0; margin: 0; list-style: none; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; }
 }
+
+/* Screenshot auf einfachen Seiten (z. B. Team Sol) */
+.page-shot { margin: 1.5rem 0 2.5rem; }
