@@ -20,7 +20,7 @@ Arbeitsanweisungen und Kontext für Claude Code. Sprache der Seite und der Kommu
   - `ueber-mich` / `about`: Über mich (CMA, Team Sol Germany, Ehrenamt)
   - `servicenow` / `servicenow`: Videos und Blogartikel (Layout `servicenow`)
   - `open-source` / `open-source`: Projekte (Layout `projects`)
-  - `kontakt` / `contact`: Platzhalter
+  - `kontakt` / `contact`: E-Mail daniel@draes.net (von Daniel bestätigt, 21.12.2026) und optional LinkedIn (Layout `contact`). Daten in `hugo.toml` unter `[params.contact]`. Die Adresse steht im HTML nur Base64-codiert und wird per kleinem Inline-Skript zusammengesetzt (Schutz vor Adress-Sammlern); ohne JS erscheint „daniel [at] draes [punkt] net“. Das Inline-Skript ist das einzige JavaScript der Seite, kein externes Skript.
   - `impressum` / `imprint`: Entwurf
   - `datenschutz` / `privacy`: Entwurf
 - `data/servicenow.yaml`: Videos (12, Felder `id`, `title`, `length`, `teaser_en`, `teaser_de`) und Blogartikel (4). Neue Einträge hier ergänzen, nicht in den Templates. Anrisstexte aus den YouTube-Beschreibungen gekürzt (Stand 21.12.2026), deutsche Fassung übersetzt; Prüfung durch Daniel offen.
@@ -30,6 +30,7 @@ Arbeitsanweisungen und Kontext für Claude Code. Sprache der Seite und der Kommu
 - `layouts/`: eigene Templates, kein externes Theme.
 - Design: Theme-Variante „editorial“ (`assets/css/themes/editorial.css`, gewählt von Daniel am 21.12.2026; Varianten „Raster“ und „Freundlich“ verworfen, „Freundlich“ zu kitschig). Auswahl über `themeVariant` in `hugo.toml`. Schrift Fraunces (OFL) selbst gehostet unter `static/fonts/`, keine externen Schriften. Keine Kapitelnummern (Daniels Wunsch). Immer hell, kein Dunkelmodus (`colorScheme = 'light'` in hugo.toml; Daniel fand die dunkle Startseite komisch, 21.12.2026).
 - `data/servicenow.yaml` → `certifications`: CMA und „Knowledge Attendee 8×“ (Anzahl laut Daniel, statt Jahreszahlen) im Header der ServiceNow-Seite. `profile_url`: Community-Profil (Angabe von Daniel, URL liefert ohne Login 403). Ob es zusätzlich ein Profil in der ServiceNow University gibt, ist offen.
+- `data/career.yaml`: Werdegang und Ausbildung (aus LinkedIn-PDF, von Daniel freigegeben 21.12.2026), eingebunden per Shortcode `{{< career >}}` auf „Über mich“. `data/servicenow.yaml` → `certifications.more`: weitere Zertifizierungen (laut Daniel aktuell). Footer: Hinweis „persönliche Seite, nicht die Meinung von ServiceNow“ (Daniel hat zugestimmt, den Arbeitgeber zu nennen). Persönliches: geboren in Deutschland, seit über 20 Jahren in der Ostschweiz (Daniels Angabe); Wohnort nicht genauer nennen.
 - `data/projects.yaml` → `image`: Screenshot aus dem öffentlichen Repo, abgelegt unter `assets/projects/`.
 - `assets/css/style.css`: Styles mit hellem und dunklem Modus, per Hugo Pipes minifiziert und mit Hash versehen. ServiceNow-Seite in Farben angelehnt an die ServiceNow-Marke (#032d42, #62d84e; Werte nicht offiziell geprüft), ohne ServiceNow-Logo.
 - `README.md`: Bauanleitung und Liste offener Punkte.
@@ -54,7 +55,7 @@ Hugo ist nicht global installiert. Hugo extended 0.170.1 wird bei Bedarf in den 
 ## Offene Punkte vor Veröffentlichung
 1. Impressum: Name, Anschrift, Kontakt, Verantwortliche. Muss rechtlich geprüft werden (Daniel ist in der Schweiz, die Domain ist .net; nicht als Juristen angenommen).
 2. Datenschutz: Hosting-Angaben, Text prüfen.
-3. Kontakt: Kontaktweg festlegen (E-Mail-Adresse). Kein Formular, keine Analytics.
+3. Kontakt: E-Mail und LinkedIn erledigt (21.12.2026).
 4. Blogartikel: vollständige Liste prüfen.
 5. Labs: bisher nur Knowledge-25-Lab-Video. Weitere Labs festlegen.
 6. Theme und Design: Editorial gewählt (21.12.2026). Offen: weitere Zertifizierungen.

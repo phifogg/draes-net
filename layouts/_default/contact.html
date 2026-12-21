@@ -1,0 +1,31 @@
+{{ define "main" }}
+{{ $c := site.Params.contact }}
+<article class="container narrow page">
+  <h1>{{ .Title }}</h1>
+  <div class="prose lead">{{ .Content }}</div>
+  <ul class="contact-list">
+    {{ with $c.mailUser }}
+    {{ $addr := printf "%s@%s" . $c.mailDomain }}
+    <li>
+      <span class="contact-label">{{ T "email" }}</span>
+      <a class="contact-value js-mail" href="#" data-m="{{ $addr | base64Encode }}" hidden></a>
+      <noscript><span class="contact-value">{{ replace (replace $addr "@" " [at] ") "." (printf " [%s] " (T "dot")) }}</span></noscript>
+    </li>
+    {{ end }}
+    {{ with $c.linkedin }}
+    <li>
+      <span class="contact-label">LinkedIn</span>
+      <a class="contact-value" href="{{ . }}" rel="noopener me">{{ T "linkedin_profile" }} →</a>
+    </li>
+    {{ end }}
+  </ul>
+</article>
+<script>
+  document.querySelectorAll(".js-mail").forEach(function (a) {
+    var m = atob(a.dataset.m);
+    a.href = "mailto:" + m;
+    a.textContent = m;
+    a.hidden = false;
+  });
+</script>
+{{ end }}

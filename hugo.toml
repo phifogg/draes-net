@@ -11,6 +11,13 @@ enableRobotsTXT = true
   themeVariant = 'editorial'
   # Farbschema: 'light' = immer hell, 'light dark' = folgt dem System
   colorScheme = 'light'
+
+  # Kontakt (Seite Kontakt). Adresse in zwei Teilen, im HTML nur Base64-codiert, Zusammenbau per Inline-JS.
+  [params.contact]
+    mailUser = 'daniel'
+    mailDomain = 'draes.net'
+    # LinkedIn-Profil-URL; leer = kein Link
+    linkedin = 'https://www.linkedin.com/in/daniel-draes-1b165792/'
   description = 'Daniel Dräs: ServiceNow, Open Source und Homelab'
 
 [languages]

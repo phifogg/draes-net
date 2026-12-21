@@ -1,0 +1,25 @@
+{{ $en := eq .Page.Site.Language.Lang "en" }}
+{{ $c := hugo.Data.career }}
+<ol class="timeline">
+  {{ range $c.positions }}
+  <li>
+    <span class="tl-years">{{ .from }}{{ if .to }}–{{ .to }}{{ else }} – {{ T "today" }}{{ end }}</span>
+    <span class="tl-body">
+      <span class="tl-title">{{ .title }}</span>
+      <span class="tl-company">{{ .company }}{{ with cond $en .note_en .note_de }} · {{ . }}{{ end }}</span>
+    </span>
+  </li>
+  {{ end }}
+</ol>
+<h3 class="tl-heading">{{ T "education" }}</h3>
+<ol class="timeline">
+  {{ range $c.education }}
+  <li>
+    <span class="tl-years">{{ .from }}–{{ .to }}</span>
+    <span class="tl-body">
+      <span class="tl-title">{{ cond $en .title_en .title_de }}</span>
+      <span class="tl-company">{{ .company }}</span>
+    </span>
+  </li>
+  {{ end }}
+</ol>

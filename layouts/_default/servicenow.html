@@ -24,6 +24,12 @@
       </li>
       {{ end }}
     </ul>
+    {{ with .more }}
+    <details class="certs-more">
+      <summary>{{ T "more_certs" }} ({{ len . }})</summary>
+      <ul>{{ range . }}<li>{{ . }}</li>{{ end }}</ul>
+    </details>
+    {{ end }}
     {{ with .profile_url }}<a class="certs-link" href="{{ . }}" rel="noopener">{{ T "sn_profile" }} →</a>{{ end }}
   </aside>
   {{ end }}

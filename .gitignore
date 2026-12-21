@@ -1,2 +1,5 @@
 .hugo_build.lock
 resources/_gen/
+# Private Unterlagen, nicht ins öffentliche Repo
+Profile.pdf
+*.pdf

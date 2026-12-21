@@ -399,6 +399,34 @@ ul { padding: 0; margin: 0; list-style: none; }
   .site-header nav a { padding: .3rem .55rem; font-size: .88rem; }
 }
 
+/* Kontaktseite */
+.contact-list { margin-top: 2.5rem; border-top: 1px solid var(--fg); }
+.contact-list li { display: grid; grid-template-columns: 9rem 1fr; gap: 1rem; align-items: baseline; padding: 1.25rem 0; border-bottom: 1px solid var(--border); }
+.contact-label { font-size: .8rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+.contact-value { font-family: "Fraunces", Georgia, serif; font-size: clamp(1.3rem, 3vw, 1.75rem); color: var(--fg); text-decoration: none; }
+a.contact-value:hover { color: var(--accent); text-decoration: underline; }
+@media (max-width: 40rem) { .contact-list li { grid-template-columns: 1fr; gap: .25rem; } }
+
+/* Weitere Zertifizierungen */
+.certs-more { margin-top: 1rem; padding-top: .9rem; border-top: 1px solid rgb(255 255 255 / .18); color: rgb(255 255 255 / .85); font-size: .9rem; }
+.certs-more summary { cursor: pointer; font-weight: 600; color: #fff; }
+.certs-more summary::marker { color: var(--sn-green); }
+.certs-more ul { margin: .6rem 0 0; display: grid; gap: .35rem; max-width: 22rem; }
+.certs-more li { padding-left: 1rem; position: relative; line-height: 1.4; }
+.certs-more li::before { content: ""; position: absolute; left: 0; top: .55em; width: .4rem; height: .4rem; background: var(--sn-green); }
+
+/* Werdegang (Zeitleiste) */
+.timeline { list-style: none; padding: 0 !important; margin: 1.25rem 0 0; border-top: 1px solid var(--fg); }
+.timeline li { display: grid; grid-template-columns: 8.5rem 1fr; gap: 1rem; padding: .85rem 0; border-bottom: 1px solid var(--border); margin: 0 !important; }
+.tl-years { font-variant-numeric: tabular-nums; color: var(--muted); font-size: .95rem; padding-top: .1rem; }
+.tl-body { display: flex; flex-direction: column; }
+.tl-title { font-weight: 600; }
+.tl-company { color: var(--muted); font-size: .95rem; }
+.tl-heading { margin-top: 2rem; font-size: 1.1rem; }
+@media (max-width: 40rem) { .timeline li { grid-template-columns: 1fr; gap: .1rem; } }
+
+.disclaimer { display: block; margin-top: .3rem; font-size: .8rem; max-width: 34rem; }
+
 /* Footer */
 .site-footer { border-top: 1px solid var(--border); font-size: .9rem; color: var(--muted); }
 .footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; padding-block: 1.75rem; }

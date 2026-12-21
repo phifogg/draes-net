@@ -21,6 +21,13 @@ certifications:
       name: "Knowledge Attendee"
       detail_de: "8 Teilnahmen an der ServiceNow Knowledge"
       detail_en: "Attended ServiceNow Knowledge 8 times"
+  # Weitere Zertifizierungen laut LinkedIn-Profil (21.12.2026), von Daniel als aktuell bestätigt.
+  more:
+    - "Certified ServiceNow Instructor"
+    - "Certified ServiceNow Technical Best Practices Workshop Leader"
+    - "Certified ServiceNow Technical Best Practices Consultant"
+    - "Certified ServiceNow Implementation Specialist"
+    - "ITIL v3 Foundation"
 
 videos:
   - id: "-M9hFYRTQgE"

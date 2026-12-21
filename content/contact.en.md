@@ -1,6 +1,8 @@
 ---
 title: "Contact"
 translationKey: "contact"
+layout: "contact"
+description: "How to reach Daniel Dräs"
 ---
 
-TODO: choose the contact route (email address or form). Decision so far: no contact form and no analytics.
+The easiest way to reach me is by email.

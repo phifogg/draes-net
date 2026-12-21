@@ -42,3 +42,17 @@
   translation: "Zertifizierung & Community"
 - id: sn_profile
   translation: "Mein Profil in der ServiceNow Community"
+- id: email
+  translation: "E-Mail"
+- id: dot
+  translation: "punkt"
+- id: linkedin_profile
+  translation: "Profil auf LinkedIn"
+- id: today
+  translation: "heute"
+- id: education
+  translation: "Ausbildung"
+- id: more_certs
+  translation: "Weitere Zertifizierungen"
+- id: disclaimer
+  translation: "Persönliche Seite. Ich arbeite bei ServiceNow; die Inhalte hier sind meine eigenen und geben nicht die Meinung von ServiceNow wieder."
