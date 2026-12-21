@@ -2,26 +2,16 @@
 # Neueste Station oben. Titel bleiben englisch (wie im Profil).
 
 positions:
-  - from: "2025"
+  # ServiceNow-Stationen zusammengefasst (Wunsch Daniel, 21.12.2026). Einzelstationen laut LinkedIn:
+  # 2025– Product Excellence Manager – Creator Workflow; 2021–2025 Product Success Manager – Creator Workflow;
+  # 2018–2021 EMEA Platform Architect Manager; 2016–2018 Principal Solution Architect Lead EMEA;
+  # 2013–2015 Senior Technical Consultant.
+  - from: "2013"
     to: ""
     title: "Product Excellence Manager – Creator Workflow"
     company: "ServiceNow"
-  - from: "2021"
-    to: "2025"
-    title: "Product Success Manager – Creator Workflow"
-    company: "ServiceNow"
-  - from: "2018"
-    to: "2021"
-    title: "EMEA Platform Architect Manager"
-    company: "ServiceNow"
-  - from: "2016"
-    to: "2018"
-    title: "Principal Solution Architect Lead EMEA"
-    company: "ServiceNow"
-  - from: "2013"
-    to: "2015"
-    title: "Senior Technical Consultant"
-    company: "ServiceNow"
+    note_de: "Vorher Consulting, Solution- und Platform-Architektur für EMEA sowie Product Success"
+    note_en: "Previously consulting, solution and platform architecture for EMEA, and product success"
   - from: "2005"
     to: "2013"
     title: "PDM Consultant"

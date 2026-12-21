@@ -1,6 +1,8 @@
 ---
 title: "About"
 translationKey: "about"
+layout: "about"
+portrait: "photos/portrait.png"
 description: "About Daniel Dräs: ServiceNow, community and volunteering"
 ---
 
@@ -14,13 +16,7 @@ I was born in Germany and have lived in eastern Switzerland for more than 20 yea
 
 {{< career >}}
 
-## Team Sol Germany
+## Beyond ServiceNow
 
-Team Sol Germany ([eh6.de](https://www.eh6.de)) is a Honda Del Sol community that I co-founded in 2001. It is still active, although not as much as before.
-
-## Volunteering
-
-I volunteer with my Mustang for two organisations:
-
-- [Sternenfahrt (V8 hilft Kindern)](https://www.sternenfahrt.ch/): full-day drives with US cars for children in difficult circumstances and their families.
-- [Ride for Good](https://ride-for-good.ch/): bike and classic car tours for people affected by illness, disability or serious hardship.
+- [Team Sol Germany](/en/team-sol/): the Honda Del Sol community I co-founded in 2001.
+- [Volunteering](/en/volunteering/): drives with my Mustang for Sternenfahrt and Ride for Good.

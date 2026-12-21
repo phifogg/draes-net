@@ -9,5 +9,5 @@ Angaben gemäss den anwendbaren Vorgaben:
 
 - Name: TODO
 - Anschrift: TODO
-- Kontakt: TODO
+- Kontakt: {{< email >}}
 - Verantwortlich für den Inhalt: TODO

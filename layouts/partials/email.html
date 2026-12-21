@@ -1,0 +1,7 @@
+{{- /* Geschützte E-Mail: im HTML nur Base64, Zusammenbau per Inline-JS (siehe baseof). Kontext: Page. */ -}}
+{{- $c := site.Params.contact -}}
+{{- with $c.mailUser -}}
+{{- $addr := printf "%s@%s" . $c.mailDomain -}}
+{{- $.Store.Set "needsMailJS" true -}}
+<a class="js-mail" href="#" data-m="{{ $addr | base64Encode }}" hidden></a><noscript>{{ replace (replace $addr "@" " [at] ") "." (printf " [%s] " (T "dot")) }}</noscript>
+{{- end -}}

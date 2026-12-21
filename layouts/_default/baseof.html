@@ -20,5 +20,15 @@
     {{ block "main" . }}{{ end }}
   </main>
   {{ partial "footer.html" . }}
+  {{ if .Store.Get "needsMailJS" }}
+  <script>
+    document.querySelectorAll(".js-mail").forEach(function (a) {
+      var m = atob(a.dataset.m);
+      a.href = "mailto:" + m;
+      a.textContent = m;
+      a.hidden = false;
+    });
+  </script>
+  {{ end }}
 </body>
 </html>

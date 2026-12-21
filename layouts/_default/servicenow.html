@@ -12,27 +12,33 @@
       <li><strong>{{ len $sn.blogs }}</strong> {{ T "blogs_short" }}</li>
       <li><strong>2011</strong> {{ T "sn_since" }}</li>
     </ul>
-  </div>
-  {{ with $sn.certifications }}
-  <aside class="certs" aria-label="{{ T "certifications" }}">
-    <p class="certs-label">{{ T "certifications" }}</p>
-    <ul>
-      {{ range .items }}
-      <li class="cert">
-        <span class="cert-short">{{ .short }}</span>
-        <span class="cert-name">{{ .name }}{{ with cond $en .detail_en .detail_de }}<small>{{ . }}</small>{{ end }}</span>
-      </li>
+    {{ with $sn.certifications }}
+    <aside class="certs" aria-label="{{ T "certifications" }}">
+      <p class="certs-label">{{ T "certifications" }}</p>
+      <ul>
+        {{ range .items }}
+        <li class="cert">
+          <span class="cert-short">{{ .short }}</span>
+          <span class="cert-name">{{ .name }}{{ with cond $en .detail_en .detail_de }}<small>{{ . }}</small>{{ end }}</span>
+        </li>
+        {{ end }}
+      </ul>
+      {{ with .more }}
+      <details class="certs-more">
+        <summary>{{ T "more_certs" }} ({{ len . }})</summary>
+        <ul>{{ range . }}<li>{{ . }}</li>{{ end }}</ul>
+      </details>
       {{ end }}
-    </ul>
-    {{ with .more }}
-    <details class="certs-more">
-      <summary>{{ T "more_certs" }} ({{ len . }})</summary>
-      <ul>{{ range . }}<li>{{ . }}</li>{{ end }}</ul>
-    </details>
+      {{ with .profile_url }}<a class="certs-link" href="{{ . }}" rel="noopener">{{ T "sn_profile" }} →</a>{{ end }}
+    </aside>
     {{ end }}
-    {{ with .profile_url }}<a class="certs-link" href="{{ . }}" rel="noopener">{{ T "sn_profile" }} →</a>{{ end }}
-  </aside>
-  {{ end }}
+  </div>
+  {{ with .Params.photo }}{{ with resources.Get . }}
+  {{ $s := .Resize "560x webp q82" }}{{ $l := .Resize "1100x webp q78" }}
+  <figure class="sn-photo">
+    <img src="{{ $s.RelPermalink }}" srcset="{{ $s.RelPermalink }} 560w, {{ $l.RelPermalink }} 1100w" sizes="(max-width: 48rem) 100vw, 34rem" width="{{ $s.Width }}" height="{{ $s.Height }}" alt="{{ T "sn_photo_alt" }}">
+  </figure>
+  {{ end }}{{ end }}
   </div>
 </section>
 

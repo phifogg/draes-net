@@ -23,7 +23,11 @@
 - id: nav_footer
   translation: "Legal"
 - id: tile_about
-  translation: "Who I am, Team Sol Germany and volunteering."
+  translation: "Who I am and my career."
+- id: tile_team-sol
+  translation: "The Honda Del Sol community, co-founded in 2001."
+- id: tile_volunteering
+  translation: "Driving my Mustang for Sternenfahrt and Ride for Good."
 - id: tile_servicenow
   translation: "{{ .videos }} videos and {{ .blogs }} community blog posts."
 - id: tile_open-source
@@ -56,3 +60,5 @@
   translation: "Further certifications"
 - id: disclaimer
   translation: "Personal site. I work at ServiceNow; the content here is my own and does not represent the views of ServiceNow."
+- id: sn_photo_alt
+  translation: "Daniel Dräs in front of the Vibe Code Lounge"

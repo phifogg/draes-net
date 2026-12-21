@@ -3,3 +3,5 @@ resources/_gen/
 # Private Unterlagen, nicht ins öffentliche Repo
 Profile.pdf
 *.pdf
+# Original-Fotos (mit EXIF/GPS), nicht ins öffentliche Repo
+PXL_*.jpg

@@ -2,6 +2,7 @@
 title: "ServiceNow"
 translationKey: "servicenow"
 layout: "servicenow"
+photo: "photos/vibe-code-lounge.jpg"
 description: "ServiceNow labs, videos and blog posts by Daniel Dräs"
 ---
 

@@ -1,6 +1,8 @@
 ---
 title: "Über mich"
 translationKey: "about"
+layout: "about"
+portrait: "photos/portrait.png"
 description: "Über Daniel Dräs: ServiceNow, Community und Ehrenamt"
 ---
 
@@ -14,13 +16,7 @@ Geboren bin ich in Deutschland, seit über 20 Jahren lebe ich in der Ostschweiz.
 
 {{< career >}}
 
-## Team Sol Germany
+## Abseits von ServiceNow
 
-Team Sol Germany ([eh6.de](https://www.eh6.de)) ist eine Honda-Del-Sol-Community, die ich 2001 mitgegründet habe. Sie ist noch aktiv, wenn auch nicht mehr sehr stark.
-
-## Ehrenamt
-
-Ich fahre ehrenamtlich mit meinem Mustang bei zwei Organisationen mit:
-
-- [Sternenfahrt (V8 hilft Kindern)](https://www.sternenfahrt.ch/): ganztägige Ausfahrten mit US-Cars für Kinder in schwierigen Lebensumständen und ihre Familien.
-- [Ride for Good](https://ride-for-good.ch/): Bike- und Oldtimertouren für Menschen mit Krankheit, Behinderung oder schweren Schicksalsschlägen.
+- [Team Sol Germany](/de/team-sol/): die Honda-Del-Sol-Community, die ich 2001 mitgegründet habe.
+- [Ehrenamt](/de/ehrenamt/): Ausfahrten mit meinem Mustang für Sternenfahrt und Ride for Good.

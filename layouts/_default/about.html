@@ -1,0 +1,16 @@
+{{ define "main" }}
+<article class="container page about">
+  <div class="about-grid">
+    <div class="about-text">
+      <h1>{{ .Title }}</h1>
+      <div class="prose">{{ .Content }}</div>
+    </div>
+    {{ with .Params.portrait }}{{ with resources.Get . }}
+    {{ $s := .Resize "420x webp q85" }}{{ $l := .Resize "840x webp q80" }}
+    <figure class="portrait">
+      <img src="{{ $s.RelPermalink }}" srcset="{{ $s.RelPermalink }} 420w, {{ $l.RelPermalink }} 840w" sizes="(max-width: 56rem) 80vw, 22rem" width="{{ $s.Width }}" height="{{ $s.Height }}" alt="Daniel Dräs">
+    </figure>
+    {{ end }}{{ end }}
+  </div>
+</article>
+{{ end }}

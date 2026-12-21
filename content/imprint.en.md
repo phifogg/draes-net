@@ -9,5 +9,5 @@ Details as required by the applicable rules:
 
 - Name: TODO
 - Address: TODO
-- Contact: TODO
+- Contact: {{< email >}}
 - Responsible for content: TODO

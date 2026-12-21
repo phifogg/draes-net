@@ -43,9 +43,19 @@ enableRobotsTXT = true
       weight = 3
 
     [[languages.de.menus.main]]
+      name = 'Team Sol'
+      pageRef = '/team-sol'
+      weight = 4
+
+    [[languages.de.menus.main]]
+      name = 'Ehrenamt'
+      pageRef = '/ehrenamt'
+      weight = 5
+
+    [[languages.de.menus.main]]
       name = 'Kontakt'
       pageRef = '/kontakt'
-      weight = 4
+      weight = 6
 
     [[languages.de.menus.footer]]
       name = 'Impressum'
@@ -78,9 +88,19 @@ enableRobotsTXT = true
       weight = 3
 
     [[languages.en.menus.main]]
+      name = 'Team Sol'
+      pageRef = '/team-sol'
+      weight = 4
+
+    [[languages.en.menus.main]]
+      name = 'Volunteering'
+      pageRef = '/volunteering'
+      weight = 5
+
+    [[languages.en.menus.main]]
       name = 'Contact'
       pageRef = '/contact'
-      weight = 4
+      weight = 6
 
     [[languages.en.menus.footer]]
       name = 'Imprint'
