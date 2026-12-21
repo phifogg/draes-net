@@ -1,0 +1,74 @@
+# CLAUDE.md – draes.net (Hugo-Webseite)
+
+Arbeitsanweisungen und Kontext für Claude Code. Sprache der Seite und der Kommunikation: Deutsch, zusätzlich Englisch als zweite Sprache der Seite. Kommunikation mit Daniel auf Deutsch, Du-Form.
+
+## Grundregeln (von Daniel vorgegeben)
+- Nichts annehmen. Wenn etwas unbekannt ist, das sagen oder mit „ich bin nicht sicher, aber…“ formulieren.
+- Keine Referenzen erfinden. Zitate und Quellen nur, wenn sie belegbar sind.
+- Angaben, die Daniel gemacht hat, als seine Angaben kennzeichnen, wenn sie nicht unabhängig geprüft sind.
+
+## Was die Seite ist
+- Digitale Visitenkarte von Daniel Draes, zweisprachig (DE und EN).
+- Vorbild für Aufbau und Stil: wildgrube.com.
+- Kein Blog-System, keine Kommentare, keine Analytics, kein Kontaktformular.
+- Statisch, gebaut mit Hugo. Pflege selten, daher wenig Aufwand bevorzugen.
+
+## Struktur
+- `hugo.toml`: Sprachen (de, en), Menüs (main, footer), Basis-URL `https://draes.net/`. Hugo v0.170.1 getestet.
+- `content/*.de.md` und `content/*.en.md`: Seiten je Sprache. Gleiche `translationKey` verbindet Übersetzungen. Dateien heißen mit Sprachsuffix, nicht in Unterordnern `de/` oder `en/`, sonst entsteht `/de/de/`.
+  - `_index`: Startseite
+  - `ueber-mich` / `about`: Über mich (CMA, Team Sol Germany, Ehrenamt)
+  - `servicenow` / `servicenow`: Videos und Blogartikel (Layout `servicenow`)
+  - `open-source` / `open-source`: Projekte (Layout `projects`)
+  - `kontakt` / `contact`: Platzhalter
+  - `impressum` / `imprint`: Entwurf
+  - `datenschutz` / `privacy`: Entwurf
+- `data/servicenow.yaml`: Videos (12) und Blogartikel (4). Neue Einträge hier ergänzen, nicht in den Templates.
+- `data/projects.yaml`: nur öffentliche GitHub-Repos: Squire und ioBroker.sainlogic. Alle anderen Repos sind privat und gehören nicht auf die Seite.
+- `i18n/de.yaml`, `i18n/en.yaml`: feste Texte.
+- `layouts/`: eigene Templates, kein externes Theme. Ein Theme ist noch nicht entschieden.
+- `static/css/style.css`: Styles mit hellem und dunklem Modus.
+- `README.md`: Bauanleitung und Liste offener Punkte.
+
+## Bauen
+```
+hugo --minify --gc --destination public
+```
+Hugo ist nicht global installiert. Die Version 0.170.1 war ein Test in der Workspace. Die Ausgabe in `public/` ist das, was ausgeliefert wird.
+
+## Inhalte, die als Daniels Angaben gelten (nicht unabhängig geprüft)
+- CMA: Daniel gehört zur ersten Gruppe des CMA-Programms und hat bei der Gestaltung der Inhalte mitgewirkt. Auf der Seite nur auf „Über mich“, nicht auf der Startseite. Eine ältere Quelle nennt 45 CMAs weltweit. Diese Zahl ist alt und darf nicht als aktueller Stand stehen.
+- Team Sol Germany (eh6.de): 2001 gegründet bzw. mitgegründet (Formulierung „mitgegründet“ im Text; Daniel sagte „quasi gegründet“). Heute noch aktiv, aber nicht mehr sehr aktiv.
+- Ehrenamt: Daniel fährt freiwillig mit seinem Mustang bei Sternenfahrt (V8 hilft Kindern, Muri AG) und Ride for Good mit.
+- Die Seiten dieser beiden Organisationen sind geprüft (Startseite-Abruf 21.12.2026). Die Rolle als freiwilliger Fahrer ist Daniels Angabe.
+
+## Quellen, die bereits geprüft sind
+- ServiceNow-Videos: YouTube-Kanal „Daniel's ServiceNow Bytes“ (12 Videos, Stand 19.12.2026).
+- Blogartikel: Community-Profil „Daniel Draes“, nur die neuesten Beiträge sichtbar. Vollständige Liste noch offen (Daniel vermutet mehr).
+- Open Source: Squire (https://github.com/phifogg/squire-gear, MIT, Version 0.8.0) und ioBroker.sainlogic (https://github.com/phifogg/ioBroker.sainlogic, MIT, zuletzt 1.2.11).
+
+## Offene Punkte vor Veröffentlichung
+1. Impressum: Name, Anschrift, Kontakt, Verantwortliche. Muss rechtlich geprüft werden (Daniel ist in der Schweiz, die Domain ist .net; nicht als Juristen angenommen).
+2. Datenschutz: Hosting-Angaben, Text prüfen.
+3. Kontakt: Kontaktweg festlegen (E-Mail-Adresse). Kein Formular, keine Analytics.
+4. Blogartikel: vollständige Liste prüfen.
+5. Labs: bisher nur Knowledge-25-Lab-Video. Weitere Labs festlegen.
+6. Theme und Design: eigenes Layout oder Theme nach Vorbild wildgrube.com.
+7. Hugo-Version vor Umsetzung auf gohugo.io prüfen.
+
+## Deployment (Homelab, noch nicht umgesetzt)
+- Ziel: Server volantis (Homelab, 192.168.5.3). Auslieferung über nginx-Container `draes-net-web` im Portainer-Stack `draes-net`, Netz `proxy-network`, kein veröffentlichter Port.
+- Öffentlich über Nginx Proxy Manager (Container `nginx-proxy-manager`, Port 81 für die Oberfläche). Proxy-Host `draes.net` ist angelegt (Ziel `http://draes-net-web:80`, aktuell HTTP only). Let's Encrypt und Force SSL stehen noch aus.
+- Das Repo `phifogg/draes-net` ist öffentlich. Dort liegt die Build-Ausgabe in `public/` plus README. Der Erstcommit ist vorbereitet, der Push muss von Daniel erfolgen.
+- Auf volantis: `git clone https://github.com/phifogg/draes-net.git /opt/docker/draes-net/repo`. Im Compose-Volume wird nur `/opt/docker/draes-net/repo/public` eingebunden. Damit ist `.git` nicht im Web erreichbar.
+- Update: `cd /opt/docker/draes-net/repo && git pull`.
+- Ablage in `/opt/docker/draes-net/` liegt außerhalb des Backrest-Backups; soll später ins Backup (Backrest-Konfiguration auf volantis anpassen).
+- Volantis hat eine alte CPU ohne x86-64-v2. Keine `:latest`-Images verwenden.
+- Compose und Ablauf: `claude/draes-net-stack.md` im Homelab-Projekt.
+
+## Sicherheits- und Stilregeln
+- Keine privaten Angaben (Adresse, Telefon, Mailadresse) veröffentlichen, die Daniel nicht bestätigt hat.
+- Keine Geheimnisse ins Repo (Zugangsdaten, Tokens, Keys).
+- Keine Analytics oder externen Skripte einbinden, solange Daniel das nicht entscheidet.
+- Commits nur, wenn Daniel es ausdrücklich verlangt.
+- Bilder von Dritten nicht ohne Zustimmung verwenden.
