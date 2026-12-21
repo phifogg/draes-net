@@ -15,8 +15,3 @@ I was born in Germany and have lived in eastern Switzerland for more than 20 yea
 ## Career
 
 {{< career >}}
-
-## Beyond ServiceNow
-
-- [Team Sol Germany](/en/team-sol/): the Honda Del Sol community I co-founded in 2001.
-- [Volunteering](/en/volunteering/): drives with my Mustang for Sternenfahrt and Ride for Good.

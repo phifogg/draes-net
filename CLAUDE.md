@@ -24,7 +24,7 @@ Arbeitsanweisungen und Kontext für Claude Code. Sprache der Seite und der Kommu
   - `kontakt` / `contact`: E-Mail daniel@draes.net (von Daniel bestätigt, 21.12.2026) und optional LinkedIn (Layout `contact`). Daten in `hugo.toml` unter `[params.contact]`. Die Adresse steht im HTML nur Base64-codiert und wird per kleinem Inline-Skript zusammengesetzt (Schutz vor Adress-Sammlern); ohne JS erscheint „daniel [at] draes [punkt] net“. Das Inline-Skript ist das einzige JavaScript der Seite, kein externes Skript.
   - `impressum` / `imprint`: Entwurf
   - `datenschutz` / `privacy`: Entwurf
-- `data/servicenow.yaml`: Videos (12, Felder `id`, `title`, `length`, `teaser_en`, `teaser_de`) und Blogartikel (4). Neue Einträge hier ergänzen, nicht in den Templates. Anrisstexte aus den YouTube-Beschreibungen gekürzt (Stand 21.12.2026), deutsche Fassung übersetzt; Prüfung durch Daniel offen.
+- `data/servicenow.yaml`: Videos (11; Flow'24-Submission auf Daniels Wunsch entfernt, Felder `id`, `title`, `length`, `teaser_en`, `teaser_de`) und Blogartikel (4). Neue Einträge hier ergänzen, nicht in den Templates. Anrisstexte aus den YouTube-Beschreibungen gekürzt (Stand 21.12.2026), deutsche Fassung übersetzt; Prüfung durch Daniel offen.
 - `assets/videos/<id>.jpg`: Vorschaubilder (eigene Videos von Daniel), lokal abgelegt, damit beim Seitenbesuch nichts von YouTube/Google geladen wird. Hugo erzeugt WebP 480/960 px.
 - `data/projects.yaml`: nur öffentliche GitHub-Repos: Squire und ioBroker.sainlogic. Alle anderen Repos sind privat und gehören nicht auf die Seite.
 - `i18n/de.yaml`, `i18n/en.yaml`: feste Texte.

@@ -1,4 +1,5 @@
-# Quelle: YouTube-Kanal "Daniel's ServiceNow Bytes" (12 Videos, Stand 19.12.2026)
+# Quelle: YouTube-Kanal "Daniel's ServiceNow Bytes" (12 Videos, Stand 19.12.2026;
+# Flow'24-Submission pSIN1f_0600 auf Wunsch von Daniel entfernt, 21.12.2026)
 # und Community-Profil "Daniel Draes" (4 Blogartikel, Stand 19.12.2026).
 # Neue Einträge oben in die passende Liste eintragen.
 #
@@ -85,11 +86,6 @@ videos:
     length: "4:16"
     teaser_en: "What the Google Drive Spoke can do: key features and practical use cases for document management between ServiceNow and Google Drive."
     teaser_de: "Was der Google Drive Spoke kann: wichtige Funktionen und Anwendungsfälle für die Dokumentenverwaltung zwischen ServiceNow und Google Drive."
-  - id: "pSIN1f_0600"
-    title: "Flow'24 Submission of ServiceNow Team Configur-AI-tors"
-    length: "1:04"
-    teaser_en: "The ServiceNow team's submission to Plat4mation's Flow'24 in Amsterdam."
-    teaser_de: "Der Beitrag des ServiceNow-Teams zu Flow'24 von Plat4mation in Amsterdam."
 
 blogs:
   - title: "Spoke Generator at K26 — I Built an Integration With Just Docs"

@@ -15,8 +15,3 @@ Geboren bin ich in Deutschland, seit über 20 Jahren lebe ich in der Ostschweiz.
 ## Werdegang
 
 {{< career >}}
-
-## Abseits von ServiceNow
-
-- [Team Sol Germany](/de/team-sol/): die Honda-Del-Sol-Community, die ich 2001 mitgegründet habe.
-- [Ehrenamt](/de/ehrenamt/): Ausfahrten mit meinem Mustang für Sternenfahrt und Ride for Good.
