@@ -18,7 +18,7 @@ Arbeitsanweisungen und Kontext für Claude Code. Sprache der Seite und der Kommu
 - `content/*.de.md` und `content/*.en.md`: Seiten je Sprache. Gleiche `translationKey` verbindet Übersetzungen. Dateien heißen mit Sprachsuffix, nicht in Unterordnern `de/` oder `en/`, sonst entsteht `/de/de/`.
   - `_index`: Startseite
   - `ueber-mich` / `about`: Über mich (CMA, Team Sol Germany, Ehrenamt)
-  - `team-sol` / `team-sol` und `ehrenamt` / `volunteering`: eigene Seiten seit 21.12.2026. Team Sol ausgebaut (Text nach Daniels Vorgabe, Screenshot von eh6.de unter `assets/teamsol/eh6.png`, eingebunden über `screenshot`/`screenshot_url` im Front Matter, Layout `single`). Ehrenamt noch offen. Im Hauptmenü und als Kacheln auf der Startseite.
+  - `team-sol` / `team-sol` und `ehrenamt` / `volunteering`: eigene Seiten seit 21.12.2026. Team Sol ausgebaut (Text nach Daniels Vorgabe, Screenshot von eh6.de unter `assets/teamsol/eh6.png`, eingebunden über `screenshot`/`screenshot_url` im Front Matter, Layout `single`). Ehrenamt ausgebaut (21.12.2026): Layout `volunteering`, Daten in `data/volunteering.yaml` (Skiclub Gams, Sternenfahrt, Ride for Good, THW-Jugend Bühl), Screenshots der Startseiten unter `assets/volunteering/`, gleiche Optik wie Open Source. Im Hauptmenü und als Kacheln auf der Startseite.
   - `servicenow` / `servicenow`: Videos und Blogartikel (Layout `servicenow`)
   - `open-source` / `open-source`: Projekte (Layout `projects`)
   - `kontakt` / `contact`: E-Mail daniel@draes.net (von Daniel bestätigt, 21.12.2026) und optional LinkedIn (Layout `contact`). Daten in `hugo.toml` unter `[params.contact]`. Die Adresse steht im HTML nur Base64-codiert und wird per kleinem Inline-Skript zusammengesetzt (Schutz vor Adress-Sammlern); ohne JS erscheint „daniel [at] draes [punkt] net“. Das Inline-Skript ist das einzige JavaScript der Seite, kein externes Skript.
@@ -48,7 +48,7 @@ Hugo ist nicht global installiert. Hugo extended 0.170.1 wird bei Bedarf in den 
 ## Inhalte, die als Daniels Angaben gelten (nicht unabhängig geprüft)
 - CMA: Daniel gehört zur ersten Gruppe des CMA-Programms und hat bei der Gestaltung der Inhalte mitgewirkt. Auf der Seite nur auf „Über mich“, nicht auf der Startseite. Eine ältere Quelle nennt 45 CMAs weltweit. Diese Zahl ist alt und darf nicht als aktueller Stand stehen.
 - Team Sol Germany (eh6.de): 2001 von Daniel gegründet (seine Formulierung seit 21.12.2026, vorher „mitgegründet“), als er zum Studienabschluss seinen ersten Honda Del Sol kaufte. Erst Plattform zum Austausch, dann Community mit mehreren Treffen pro Jahr; Höhepunkt ein Treffen in Hanau mit über 50 Autos; Del-Sol-Produktion 1998 eingestellt (von Daniel korrigiert, vorher 1997); heute wenig Aktivität, Saisonstart am 1. Mai in Überlingen hält sich. Alles Daniels Angaben.
-- Ehrenamt: Daniel fährt freiwillig mit seinem Mustang bei Sternenfahrt (V8 hilft Kindern, Muri AG) und Ride for Good mit.
+- Ehrenamt: Daniel fährt freiwillig mit seinem Mustang bei Sternenfahrt (V8 hilft Kindern, Muri AG) und Ride for Good mit. Skiclub Gams: seit 2018 Hauptverantwortlicher JO (Jugendorganisation). THW Bühl: Jugendarbeit ca. 1996–2003. Rollen und Zeiträume sind Daniels Angaben; Beschreibungen der Organisationen nach deren Startseiten (21.12.2026). Daniel hat Gams selbst genannt, obwohl der Wohnort sonst nicht genauer genannt wird.
 - Die Seiten dieser beiden Organisationen sind geprüft (Startseite-Abruf 21.12.2026). Die Rolle als freiwilliger Fahrer ist Daniels Angabe.
 
 ## Quellen, die bereits geprüft sind

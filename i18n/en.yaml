@@ -27,7 +27,7 @@
 - id: tile_team-sol
   translation: "The Honda Del Sol community, founded in 2001."
 - id: tile_volunteering
-  translation: "Driving my Mustang for Sternenfahrt and Ride for Good."
+  translation: "Youth work at the ski club, and driving my Mustang for Sternenfahrt and Ride for Good."
 - id: tile_servicenow
   translation: "{{ .videos }} videos and {{ .blogs }} community blog posts."
 - id: tile_open-source
@@ -62,3 +62,5 @@
   translation: "Personal site. I work at ServiceNow; the content here is my own and does not represent the views of ServiceNow."
 - id: sn_photo_alt
   translation: "Daniel Dräs in front of the Vibe Code Lounge"
+- id: website
+  translation: "Visit website"

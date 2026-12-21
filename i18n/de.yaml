@@ -27,7 +27,7 @@
 - id: tile_team-sol
   translation: "Die Honda-Del-Sol-Community, 2001 gegründet."
 - id: tile_volunteering
-  translation: "Mit dem Mustang für Sternenfahrt und Ride for Good."
+  translation: "Jugendarbeit im Skiclub, mit dem Mustang für Sternenfahrt und Ride for Good."
 - id: tile_servicenow
   translation: "{{ .videos }} Videos und {{ .blogs }} Blogartikel aus der Community."
 - id: tile_open-source
@@ -62,3 +62,5 @@
   translation: "Persönliche Seite. Ich arbeite bei ServiceNow; die Inhalte hier sind meine eigenen und geben nicht die Meinung von ServiceNow wieder."
 - id: sn_photo_alt
   translation: "Daniel Dräs vor der Vibe Code Lounge"
+- id: website
+  translation: "Zur Website"

@@ -1,10 +1,8 @@
 ---
 title: "Volunteering"
 translationKey: "volunteering"
-description: "Volunteering: Daniel Dräs drives his Mustang for Sternenfahrt and Ride for Good"
+layout: "volunteering"
+description: "Volunteering by Daniel Dräs: youth work at Skiclub Gams, driving his Mustang for Sternenfahrt and Ride for Good, formerly THW youth in Bühl"
 ---
 
-I volunteer with my Mustang for two organisations:
-
-- [Sternenfahrt (V8 hilft Kindern)](https://www.sternenfahrt.ch/): full-day drives with US cars for children in difficult circumstances and their families.
-- [Ride for Good](https://ride-for-good.ch/): bike and classic car tours for people affected by illness, disability or serious hardship.
+Youth work at the ski club, and out on the road with my Mustang for people who need a break.

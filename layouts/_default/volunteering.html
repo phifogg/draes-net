@@ -1,0 +1,31 @@
+{{ define "main" }}
+{{ $en := eq .Site.Language.Lang "en" }}
+<section class="oss-hero">
+  <div class="container">
+    <h1>{{ .Title }}</h1>
+    <div class="lead">{{ .Content }}</div>
+  </div>
+</section>
+<section class="container oss-list">
+  {{ range $i, $p := hugo.Data.volunteering.items }}
+  <article class="project-row{{ if modBool $i 2 }}{{ else }} flip{{ end }}">
+    <a class="shot" href="{{ .url }}" rel="noopener" tabindex="-1" aria-hidden="true">
+      <span class="shot-bar"><i></i><i></i><i></i></span>
+      {{ with .image }}{{ with resources.Get (printf "volunteering/%s" .) }}
+      {{ $s := .Resize "760x webp q82" }}{{ $l := .Resize "1400x webp q78" }}
+      <img src="{{ $s.RelPermalink }}" srcset="{{ $s.RelPermalink }} 760w, {{ $l.RelPermalink }} 1400w" sizes="(max-width: 56rem) 100vw, 40rem" width="{{ $s.Width }}" height="{{ $s.Height }}" alt="{{ T "screenshot" }}: {{ $p.name }}" loading="lazy" decoding="async">
+      {{ end }}{{ end }}
+    </a>
+    <div class="project-text">
+      <h2><a href="{{ .url }}" rel="noopener">{{ .name }}</a></h2>
+      <p>{{ cond $en .desc_en .desc_de }}</p>
+      <div class="project-meta">
+        <span class="badge">{{ cond $en .role_en .role_de }}</span>
+        {{ with cond $en .period_en .period_de }}<span class="badge">{{ . }}</span>{{ end }}
+        <a class="btn" href="{{ .url }}" rel="noopener">{{ T "website" }} →</a>
+      </div>
+    </div>
+  </article>
+  {{ end }}
+</section>
+{{ end }}

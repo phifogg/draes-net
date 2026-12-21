@@ -199,11 +199,11 @@ ul { padding: 0; margin: 0; list-style: none; }
 .tile-servicenow:hover { box-shadow: inset 0 3px 0 var(--sn-green), var(--shadow-hover); }
 
 /* Open-Source-Seite: hell und freundlich */
-.page-projects { --oss-bg: #fff8ee; --oss-ink: #2b2118; --oss-accent: #e8590c; --oss-soft: #ffe8cc; }
+.page-projects, .page-volunteering { --oss-bg: #fff8ee; --oss-ink: #2b2118; --oss-accent: #e8590c; --oss-soft: #ffe8cc; }
 @media (prefers-color-scheme: dark) {
   .page-projects { --oss-bg: #1b1712; --oss-ink: #f3ece4; --oss-accent: #ff922b; --oss-soft: #3a2a1a; }
 }
-.page-projects main { background: var(--oss-bg); color: var(--oss-ink); }
+.page-projects main, .page-volunteering main { background: var(--oss-bg); color: var(--oss-ink); }
 
 .oss-hero { padding-block: clamp(3.5rem, 8vw, 5.5rem) 1rem; }
 .oss-hero .eyebrow { background: var(--oss-soft); color: var(--oss-accent); }

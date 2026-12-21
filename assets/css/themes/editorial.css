@@ -43,7 +43,7 @@ h1 { font-weight: 600; }
 
 .shot, .project-row.flip .shot { transform: none; border-radius: 3px; box-shadow: 0 0 0 1px var(--border); }
 .btn { border-radius: 0; }
-.page-projects { --oss-bg: #f7f3ec; --oss-ink: #2b2118; --oss-soft: #f1e4d4; --oss-accent: #b4441c; }
+.page-projects, .page-volunteering { --oss-bg: #f7f3ec; --oss-ink: #2b2118; --oss-soft: #f1e4d4; --oss-accent: #b4441c; }
 @media (max-width: 40rem) {
   .site-header nav a { margin-inline: .25rem; padding-inline: .1rem; }
 }
