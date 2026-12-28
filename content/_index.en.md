@@ -2,4 +2,4 @@
 title: "Daniel Dräs"
 ---
 
-I have been working with the ServiceNow platform since 2011. Here I share what I learn along the way and show my open source projects.
+This site brings together my videos and articles about the platform, my open source projects, and what I care about outside work: Team Sol Germany and volunteering.

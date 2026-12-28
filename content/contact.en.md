@@ -2,7 +2,7 @@
 title: "Contact"
 translationKey: "contact"
 layout: "contact"
-description: "How to reach Daniel Dräs"
+description: "Contact Daniel Dräs by email or on LinkedIn"
 ---
 
-The easiest way to reach me is by email.
+Questions, feedback or an idea to discuss? Email is the best way to reach me.

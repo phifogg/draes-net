@@ -6,10 +6,10 @@ screenshot: "teamsol/eh6.png"
 screenshot_url: "https://www.eh6.de"
 ---
 
-I founded Team Sol Germany in 2001, after buying my first Honda Civic Del Sol to mark the end of my studies.
+In 2001 I marked the end of my studies by buying my first Honda Civic Del Sol. That same year, I founded Team Sol Germany.
 
-At first the site was simply a place to talk with like-minded people. It quickly grew into a community with several meetups a year. One highlight was a meetup in Hanau with more than 50 cars.
+What began as a platform for like-minded enthusiasts soon grew into a community with several meetups a year. Among the highlights was a gathering in Hanau that brought together more than 50 cars.
 
-The heyday of the Del Sol is over, though: Honda ended production in 1998. The site lives on, even if there is little activity today. One meetup has stood the test of time: the season opener on 1 May in Überlingen.
+Honda ended production of the Del Sol in 1998, and the community has since become quieter. One tradition has endured, however: the season opener in Überlingen on 1 May.
 
 Visit the community: [eh6.de](https://www.eh6.de)

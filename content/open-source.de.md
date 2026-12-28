@@ -5,4 +5,4 @@ layout: "projects"
 description: "Open-Source-Projekte von Daniel Dräs"
 ---
 
-Meine öffentlichen Projekte auf GitHub.
+Software, die ich unter MIT-Lizenz auf GitHub veröffentliche: ein Adapter für die Heimautomation und ein Werkzeug für Gaming-Peripherie.

@@ -6,11 +6,11 @@ portrait: "photos/portrait.png"
 description: "Über Daniel Dräs: ServiceNow, Community und Ehrenamt"
 ---
 
-Ich bin Product Excellence Manager für Creator Workflow bei ServiceNow. Mit der Plattform arbeite ich seit 2011: zuerst bei Hilti, seit 2013 bei ServiceNow selbst. Ich bin Certified Master Architect (CMA). Ich gehörte zur ersten Gruppe des CMA-Programms und habe bei der Gestaltung der Inhalte mitgewirkt.
+Als Product Excellence Manager bei ServiceNow bin ich für den Bereich Creator Workflow tätig. Die Plattform kenne ich seit 2011 aus unterschiedlichen Perspektiven: zunächst aus Projekten bei Hilti, seit 2013 bei ServiceNow selbst, wo mich mein Weg über Consulting sowie Solution- und Platform-Architektur für EMEA in den Produktbereich geführt hat.
 
-Mein Wissen teile ich über Labs, Videos und Blogartikel. Mehr dazu unter [ServiceNow](/de/servicenow/).
+Als Certified Master Architect (CMA) gehörte ich zur ersten Gruppe des Programms und habe an der Gestaltung seiner Inhalte mitgewirkt. Meine Erfahrung gebe ich in Labs, Videos und Fachartikeln weiter; eine Übersicht findest du auf der Seite [ServiceNow](/de/servicenow/).
 
-Geboren bin ich in Deutschland, seit über 20 Jahren lebe ich in der Ostschweiz.
+Geboren in Deutschland, lebe ich seit über 20 Jahren in der Ostschweiz.
 
 ## Werdegang
 

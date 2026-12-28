@@ -3,7 +3,7 @@ title: "ServiceNow"
 translationKey: "servicenow"
 layout: "servicenow"
 photo: "photos/vibe-code-lounge.jpg"
-description: "ServiceNow labs, videos and blog posts by Daniel Dräs"
+description: "ServiceNow labs, videos and articles by Daniel Dräs"
 ---
 
-Videos from my YouTube channel "Daniel's ServiceNow Bytes" and blog posts from the ServiceNow Community.
+Practical knowledge about the ServiceNow platform: demos, lab walkthroughs and how-to guides from my YouTube channel "Daniel's ServiceNow Bytes", along with articles in the ServiceNow Community.

@@ -1,9 +1,9 @@
 - id: home_lead
-  translation: "Here you can find me, my ServiceNow work and my open source projects."
+  translation: "Product Excellence Manager at ServiceNow. At home on the platform since 2011."
 - id: videos
   translation: "Videos"
 - id: blogs
-  translation: "Blog posts in the ServiceNow Community"
+  translation: "Articles in the ServiceNow Community"
 - id: projects
   translation: "Projects"
 - id: source_code
@@ -23,19 +23,19 @@
 - id: nav_footer
   translation: "Legal"
 - id: tile_about
-  translation: "Who I am and my career."
+  translation: "Professional background and career."
 - id: tile_team-sol
-  translation: "The Honda Civic Del Sol community, founded in 2001."
+  translation: "The Honda Civic Del Sol community I founded in 2001."
 - id: tile_volunteering
-  translation: "Youth work at the ski club, and driving my Mustang for Sternenfahrt and Ride for Good."
+  translation: "Youth work at Skiclub Gams, charity drives with Sternenfahrt and Ride for Good."
 - id: tile_servicenow
-  translation: "{{ .videos }} videos and {{ .blogs }} community blog posts."
+  translation: "{{ .videos }} videos and {{ .blogs }} hands-on articles."
 - id: tile_open-source
-  translation: "{{ .projects }} public projects on GitHub."
+  translation: "{{ .projects }} MIT-licensed projects on GitHub."
 - id: sn_eyebrow
   translation: "Labs · Videos · Blog"
 - id: blogs_short
-  translation: "Blog posts"
+  translation: "Articles"
 - id: sn_since
   translation: "started with ServiceNow"
 - id: watch_youtube

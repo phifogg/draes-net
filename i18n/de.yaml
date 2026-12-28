@@ -1,9 +1,9 @@
 - id: home_lead
-  translation: "Hier findest du mich, meine ServiceNow-Arbeit und meine Open-Source-Projekte."
+  translation: "Product Excellence Manager bei ServiceNow. Seit 2011 auf der Plattform zu Hause."
 - id: videos
   translation: "Videos"
 - id: blogs
-  translation: "Blogartikel in der ServiceNow Community"
+  translation: "Fachartikel in der ServiceNow Community"
 - id: projects
   translation: "Projekte"
 - id: source_code
@@ -23,21 +23,21 @@
 - id: nav_footer
   translation: "Rechtliches"
 - id: tile_about
-  translation: "Wer ich bin und mein Werdegang."
+  translation: "Beruflicher Hintergrund und Werdegang."
 - id: tile_team-sol
-  translation: "Die Honda-CRX-Del-Sol-Community, 2001 gegründet."
+  translation: "Die Community rund um den Honda CRX Del Sol, von mir 2001 gegründet."
 - id: tile_volunteering
-  translation: "Jugendarbeit im Skiclub, mit dem Mustang für Sternenfahrt und Ride for Good."
+  translation: "Nachwuchsarbeit im Skiclub Gams, Ausfahrten mit Sternenfahrt und Ride for Good."
 - id: tile_servicenow
-  translation: "{{ .videos }} Videos und {{ .blogs }} Blogartikel aus der Community."
+  translation: "{{ .videos }} Videos und {{ .blogs }} Fachartikel aus der Praxis."
 - id: tile_open-source
-  translation: "{{ .projects }} öffentliche Projekte auf GitHub."
+  translation: "{{ .projects }} Projekte unter MIT-Lizenz auf GitHub."
 - id: sn_eyebrow
   translation: "Labs · Videos · Blog"
 - id: blogs_short
-  translation: "Blogartikel"
+  translation: "Fachartikel"
 - id: sn_since
-  translation: "Start mit ServiceNow"
+  translation: "Einstieg in ServiceNow"
 - id: watch_youtube
   translation: "Auf YouTube ansehen"
 - id: screenshot

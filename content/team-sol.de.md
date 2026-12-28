@@ -6,10 +6,10 @@ screenshot: "teamsol/eh6.png"
 screenshot_url: "https://www.eh6.de"
 ---
 
-Team Sol Germany habe ich 2001 gegründet, als ich mir zum Abschluss meines Studiums meinen ersten Honda CRX Del Sol gekauft hatte.
+Zum Abschluss meines Studiums kaufte ich mir 2001 meinen ersten Honda CRX Del Sol. Im selben Jahr gründete ich Team Sol Germany.
 
-Am Anfang war die Seite einfach eine Plattform, um mich mit Gleichgesinnten auszutauschen. Daraus wurde recht schnell eine Community mit mehreren Treffen pro Jahr. Ein Höhepunkt war sicher ein Treffen in Hanau mit über 50 Autos.
+Was als Plattform für den Austausch unter Gleichgesinnten begann, entwickelte sich rasch zu einer Community mit mehreren Treffen pro Jahr. Zu den Höhepunkten zählt ein Treffen in Hanau, zu dem über 50 Fahrzeuge zusammenkamen.
 
-Die grossen Zeiten des Del Sol sind allerdings Geschichte, denn Honda hat die Produktion 1998 eingestellt. Die Seite lebt trotzdem weiter, auch wenn heute nur noch wenig los ist. Ein Treffen hat sich gehalten: der Saisonstart am 1. Mai in Überlingen.
+Honda hat die Produktion des Del Sol 1998 eingestellt, und inzwischen ist es auch um die Community ruhiger geworden. Eine Tradition hat sich jedoch gehalten: der gemeinsame Saisonstart am 1. Mai in Überlingen.
 
 Zur Community: [eh6.de](https://www.eh6.de)

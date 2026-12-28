@@ -2,7 +2,7 @@
 title: "Kontakt"
 translationKey: "contact"
 layout: "contact"
-description: "So erreichst du Daniel Dräs"
+description: "Kontakt zu Daniel Dräs per E-Mail und LinkedIn"
 ---
 
-Am einfachsten erreichst du mich per E-Mail.
+Fragen, Anregungen oder Interesse an einem Austausch? Am besten erreichst du mich per E-Mail.
